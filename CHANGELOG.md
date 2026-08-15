@@ -93,6 +93,13 @@ This is a beta mitigation for a reported `ArrayIndexOutOfBoundsException` in `Re
 
 This is the English 2.5.0 release for Starsector 0.98a. The separate Chinese 2.0.0 editions have not yet been updated to the 2.5.0 feature set.
 
+## 2.0.0 Hotfix — 2026-08-12
+
+### Fixes
+
+- Removes the Flaming Sword from the Shrouded Substrate weapon-assembly menu.
+- Consolidates Hall story-point notifications into one 30-day summary.
+
 ## 2.0.0 Beta — 2026-08-07
 
 ### Highlights

@@ -100,8 +100,11 @@ public class StoryPointGeneratorScript implements EveryFrameScript {
                 notificationDays %= NOTIFICATION_INTERVAL_DAYS;
             } else if (Global.getSector().getCampaignUI() != null) {
                 Global.getSector().getCampaignUI().addMessage(
-                        "Hall of Triumph generated " + notificationPoints + " story point"
-                                + (notificationPoints == 1 ? " this month." : "s this month."));
+                        ShipTrophyL10n.format(
+                                notificationPoints == 1
+                                        ? "story_point_monthly_singular"
+                                        : "story_point_monthly_plural",
+                                notificationPoints));
                 notificationPoints = 0;
                 notificationDays %= NOTIFICATION_INTERVAL_DAYS;
             }
