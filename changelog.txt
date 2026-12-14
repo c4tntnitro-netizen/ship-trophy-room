@@ -1,0 +1,36 @@
+Version 2.5.6
+- Fixed the A Borrowed Name hypershunt blockades opening an empty dialog. Existing saves are repaired automatically.
+
+Version 2.5.5
+- Fixed startup without Peerless Skills.
+
+Version 2.5.4
+- Updated for Starsector 0.98.5a.
+- Completing A Borrowed Name awards one Peerless point when Peerless Skills is enabled.
+- Discipline now supports Eternal Iron Shell.
+- Leaving the Space Elevator early no longer completes the quest.
+
+Version 2.5.3
+- Rebuilt the Ivory Custodian fleet with its own ship variants.
+- Choosing to fight the Pather and pirate blockades goes straight to battle preparation.
+- New console command: SpawnIvoryOrdo.
+
+Version 2.5.2
+- The Ship Gallery is now off by default, with a LunaLib setting to turn it on.
+- Fixed LunaLib settings being ignored.
+- Fixes for Isa's conversations and the AddIsa command.
+
+Version 2.5.1
+- Fix for a possible crash in the shared market cache.
+
+Version 2.5.0
+- New Ship Gallery.
+- Monthly credit stipend for unique ships on display.
+- Isa joins at level 8 with two unique skills.
+- New LunaLib settings and optional achievements.
+- Gan Eden and balance fixes.
+
+Version 2.0.0
+- Completed the A Borrowed Name questline, including Gan Eden.
+- Added the Shattered Ring homecoming.
+- Added pirate and Luddic Path Mk IV ships.

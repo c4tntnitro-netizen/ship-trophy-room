@@ -1,0 +1,11 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/c4tntnitro-netizen/ship-trophy-room/main/hall_of_triumph.version",
+  "modName": "Hall of Triumph",
+  "directDownloadURL": "https://github.com/c4tntnitro-netizen/ship-trophy-room/releases/latest",
+  "changelogURL": "https://raw.githubusercontent.com/c4tntnitro-netizen/ship-trophy-room/main/changelog.txt",
+  "modVersion": {
+    "major": 2,
+    "minor": 5,
+    "patch": 6
+  }
+}

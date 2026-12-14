@@ -17,6 +17,14 @@ if (-not $resolvedModRoot.StartsWith($workspacePrefix, [System.StringComparison]
 # Preflight declared binaries before replacing an existing package. Staging and
 # experimental JARs in the source directory are not release dependencies.
 $modInfo = Get-Content -LiteralPath (Join-Path $PSScriptRoot "mod_info.json") -Raw | ConvertFrom-Json
+
+# Version Checker and LunaLib compare this file with the copy on GitHub main,
+# so it must name the version being released.
+$versionFile = Get-Content -LiteralPath (Join-Path $PSScriptRoot "hall_of_triumph.version") -Raw | ConvertFrom-Json
+$checkerVersion = "{0}.{1}.{2}" -f $versionFile.modVersion.major, $versionFile.modVersion.minor, $versionFile.modVersion.patch
+if ($checkerVersion -ne $modInfo.version) {
+    throw "hall_of_triumph.version says $checkerVersion, mod_info.json says $($modInfo.version)"
+}
 $jarCopies = @()
 foreach ($relativeJar in @($modInfo.jars)) {
     if ($relativeJar -isnot [string] -or [string]::IsNullOrWhiteSpace($relativeJar) -or
@@ -51,6 +59,8 @@ if (Test-Path -LiteralPath $resolvedModRoot) {
 New-Item -ItemType Directory -Force -Path $resolvedModRoot | Out-Null
 
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot "mod_info.json") -Destination $resolvedModRoot
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot "hall_of_triumph.version") -Destination $resolvedModRoot
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot "changelog.txt") -Destination $resolvedModRoot
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot "README.md") -Destination $resolvedModRoot
 if (Test-Path -LiteralPath (Join-Path $PSScriptRoot "CHANGELOG.md")) {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot "CHANGELOG.md") -Destination $resolvedModRoot

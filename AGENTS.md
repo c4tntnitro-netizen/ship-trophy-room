@@ -13,3 +13,7 @@
 - Every bracketed runtime status or quest-progression line in the `text` column must be included verbatim in `SetTextHighlights` for that rule.
 - After every `rules.csv` edit, run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\validate_rules.ps1`. Treat any validation failure as blocking.
 - Before packaging, regenerate the rules-derived proofreading copies with `tools/build_gan_eden_master.ps1`, then run the normal build and package scripts.
+
+## Releases
+
+- For every release, set `modVersion` in `hall_of_triumph.version` to the `mod_info.json` version and add a short entry to `changelog.txt`. Version Checker and LunaLib read both from GitHub `main`; `package.ps1` stops when the versions differ.
