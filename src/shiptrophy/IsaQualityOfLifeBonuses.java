@@ -32,9 +32,9 @@ public final class IsaQualityOfLifeBonuses {
                 .getIsaSensorProfileReductionPercent();
         float burnBonus = HallOfTriumphFeatures.getIsaBurnLevelBonus();
         fleet.getStats().getSensorProfileMod().modifyPercent(
-                SENSOR_MOD, -sensorReduction, "Isa: fleetwide sensor baffling");
+                SENSOR_MOD, -sensorReduction, ShipTrophyL10n.get("isa_bonus_sensor_profile"));
         fleet.getStats().getFleetwideMaxBurnMod().modifyFlat(
-                BURN_MOD, burnBonus, "Isa: synchronized drive tuning");
+                BURN_MOD, burnBonus, ShipTrophyL10n.get("isa_bonus_burn_level"));
 
         reimburseCrewPay(fleet, elapsedDays);
     }

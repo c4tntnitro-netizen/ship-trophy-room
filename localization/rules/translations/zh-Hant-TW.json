@@ -257,37 +257,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaMainJoin::script::002::SetTooltip::01",
-                        "sourceHash":  "e5c1783ac1d4a2c1c85154da6447f4b72a9601775a87b8adeb298bbbc636f5ff",
-                        "source":  "Every vanilla Hall of Triumph ledger is complete. Isa can now join your officer roster.",
-                        "target":  "所有原版《凱旋殿堂》的帳簿均已填寫完畢。艾薩現在可以加入你的軍官名單了。",
-                        "backTranslation":  "All ledgers for the original *Hall of Triumph* have been completed. Isa can now be added to your roster of officers.",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
-                        "issues":  [
-
-                                   ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 45%. Fluent review still required.",
-                        "traditionalArtFragments":  [
-
-                                                    ],
-                        "artNote":  "",
-                        "allowedLatin":  [
-
-                                         ],
-                        "allowVariant":  false
-                    },
-                    {
-                        "key":  "shipTrophyIsaMainGallery::option::001::ship_trophy_isa_gallery",
-                        "sourceHash":  "6b8d7ee793007db9501373188c07b419520a740782a376272fd2dff66e9584a3",
-                        "source":  "View the Ship Gallery.",
-                        "target":  "瀏覽飛船圖庫。",
-                        "backTranslation":  "Browse the spaceship gallery.",
+                        "sourceHash":  "4979ad9cd3b045d4453a1428959f45b6723dd3cc22dabed641fa12f141b98e9e",
+                        "source":  "Isa has completed Awe and can now join your officer roster.",
+                        "target":  "艾薩已完成敬畏，現在可以加入你的軍官名單。",
+                        "backTranslation":  "Isa has completed Awe and can now join your officer list.",
                         "status":  "draft",
-                        "confidence":  "low",
+                        "confidence":  "high",
                         "issues":  [
-                                       "Automated back-translation retained less than 34% of the source content vocabulary; check for semantic drift."
+
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 33%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -509,8 +488,8 @@
                     },
                     {
                         "key":  "shipTrophyIsaShatteredRingChildhood::text",
-                        "sourceHash":  "8425b8e5223daaf8a03067bfa65ae62076f421dadc07fec9630a4e835e094c49",
-                        "source":  "\"Arc Two, mostly,\" Isa says. \"That was where the habitation decks were. Arc One had the good machine shops, but their gravity used to cut out whenever the ore processor started.\"\nShe smiles at the memory.\n\"You learned to keep one hand near a railing and never put a tool down without clipping it to something. The wreck-farms supplied whatever the station couldn\u0027t make, and every broken machine became three working machines if you gave the mechanics enough time.\"\nIsa rests the spanner against her shoulder.\n\"People say a place like that teaches you how to survive. Mostly, it teaches you that almost anything can be repaired if enough people are willing to hold it together.\"",
+                        "sourceHash":  "ec73d2bbc741eec2cbc2e8304d3a003257ee4f4b2353b054c77cc9dd7a1de2fe",
+                        "source":  "\"Arc Two, mostly,\" Isa says. \"That was where the habitation decks were. Arc One had the good machine shops, but their gravity used to cut out whenever the ore processor started.\"\r\nShe smiles at the memory.\r\n\"You learned to keep one hand near a railing and never put a tool down without clipping it to something. The wreck-farms supplied whatever the station couldn\u0027t make, and every broken machine became three working machines if you gave the mechanics enough time.\"\r\nIsa rests the spanner against her shoulder.\r\n\"People say a place like that teaches you how to survive. Mostly, it teaches you that almost anything can be repaired if enough people are willing to hold it together.\"",
                         "target":  "\"主要是第二弧，\" 艾薩說道。\"那裡是居住甲板所在的位置。第一弧雖然有設備完善的機加工車間，但每當礦石處理器啟動時，那裡的重力就會中斷。\"\n她回想起這段往事，露出了微笑。\n\"你學會了一隻手要緊貼欄杆，而且絕不在將工具夾在某處之前就隨意放下。 殘骸農場供應著空間站無法自行製造的一切，只要給機械師們足夠的時間，每一台故障的機器都能變為三台能正常運作的機器。\"\n艾薩將扳手靠在肩上。\n\"人們說，那樣的地方會教你如何生存。 但最重要的是，它教會你：只要有足夠多的人願意齊心協力，幾乎任何東西都能被修好。\"",
                         "backTranslation":  "\" is mainly in the Second Arc, said Aisa. \" That\u0027s where the living quarters are located. Although Arc One has a well-equipped machine shop, gravity is cut off there whenever the ore processor is activated. \"\nShe recalled this memory and smiled.\n\" You learned to keep one hand firmly on the railing and never to set your tools down carelessly until you’d secured them somewhere. The Wreck Farm supplied everything the space station couldn’t manufacture on its own; given enough time, the mechanics could turn every broken machine into three fully functional ones. \"\nIsa rested the wrench on her shoulder.\n\" People say a place like that teaches you how to survive. But most importantly, it teaches you that as long as enough people are willing to work together, almost anything can be fixed. \"",
                         "status":  "machine-reviewed",
@@ -593,8 +572,8 @@
                     },
                     {
                         "key":  "shipTrophyIsaShatteredRingMiss::text",
-                        "sourceHash":  "188b19fe3a3a1b09bb93fc6d402cc59934ca9d47364bad538d7886a550686f7f",
-                        "source":  "\"Of course not.\"\nIsa answers too quickly.\n\"I don\u0027t miss the recycler alarms, or the gravity failures, or food that tasted like somebody had described vegetables to a nutrient printer.\"\nShe looks past the comm pickup for a moment.\n\"I miss knowing every voice on the maintenance channel. I miss people shouting repair advice through three decks of open conduit. I miss knowing that if one bulkhead failed, half the Ring would arrive with welding torches before the pressure alarm finished sounding.\"\nHer gaze returns to you.\n\"It\u0027s still home. This fleet is too. Don\u0027t make that expression; I\u0027m not saying it twice.\"",
+                        "sourceHash":  "8dfd456686103d98649023aec0f5f499ad6205498f8be54215b0539c5f7a5b2f",
+                        "source":  "\"Of course not.\"\r\nIsa answers too quickly.\r\n\"I don\u0027t miss the recycler alarms, or the gravity failures, or food that tasted like somebody had described vegetables to a nutrient printer.\"\r\nShe looks past the comm pickup for a moment.\r\n\"I miss knowing every voice on the maintenance channel. I miss people shouting repair advice through three decks of open conduit. I miss knowing that if one bulkhead failed, half the Ring would arrive with welding torches before the pressure alarm finished sounding.\"\r\nHer gaze returns to you.\r\n\"It\u0027s still home. This fleet is too. Don\u0027t make that expression; I\u0027m not saying it twice.\"",
                         "target":  "\"當然不是。\"\n艾薩回答得太快了。\n\"我不會錯過回收器的警報聲、重力系統故障，或是那種彷彿有人向營養素列印機描述蔬菜後印出來的食物。\"\n她目光越過通訊接收器，凝視片刻。\n\"我懷念能認出維修頻道上每一個聲音的日子。 我懷念人們透過三層甲板的開放式管線大聲喊出維修建議的樣子。我懷念那種感覺——只要有一道隔艙壁失效，在壓力警報聲尚未停止之前，半個環的成員就會帶著焊接槍趕來。\"\n她的目光又回到了你身上。\n\"這裡依然是家。這支艦隊也是。別露出那種表情；我不會說第二遍的。\"",
                         "backTranslation":  "\" Of course not. \"\nIsa answered too quickly.\n\" I wouldn’t miss the recycler’s alarm, a malfunction in the gravity system, or that food that looks like it was printed by a nutrient printer after someone described vegetables to it. \"\nHer gaze drifted past the comm receiver and lingered for a moment.\n\" I miss the days when I could recognize every voice on the maintenance channel. I miss the way people used to shout out repair suggestions through the open conduits spanning three decks. I miss that feeling—wherever a bulkhead failed, half the crew would be rushing over with their welding torches before the pressure alarms had even stopped blaring. \"\nHer gaze returned to you.\n\" This is still home. So is this fleet. Don’t give me that look; I won’t say it again. \"",
                         "status":  "machine-reviewed",
@@ -677,8 +656,8 @@
                     },
                     {
                         "key":  "shipTrophyIsaGanEdenHub::text",
-                        "sourceHash":  "5d98a575ea2a5afbffc728b7ae3844388abab86735b94d61f3ec31fc936dd5b2",
-                        "source":  "\"Yeah.\"\nIsa leans back in her chair.\r\nFor once, she does not immediately have something clever to add.",
+                        "sourceHash":  "3200035ddfb0a32a6c42982504e56ba4ad1a607dcfcfafa742681bfa4b9b9c46",
+                        "source":  "\"Yeah.\"\r\nIsa leans back in her chair.\r\nFor once, she does not immediately have something clever to add.",
                         "target":  "\"是啊。\"\n艾薩向後靠在椅子上。\r\n難得一次，她沒有立刻想出什麼機智的回應。",
                         "backTranslation":  "\" Yeah. \"\nIsa leaned back in her chair.\r\nFor once, she didn\u0027t immediately come up with a witty retort.",
                         "status":  "machine-reviewed",
@@ -1642,17 +1621,17 @@
                         "allowVariant":  false
                     },
                     {
-                        "key":  "shipTrophyIsaMasterworkIncomplete::option::001::ship_trophy_isa_masterwork",
+                        "key":  "shipTrophyIsaMasterworkIncomplete::option::001::ship_trophy_isa_open",
                         "sourceHash":  "4dc8c24acdcd1c8ebb19b76609767c94348b8d892fd6504249da2a30fed1c530",
                         "source":  "Back.",
                         "target":  "返回。",
                         "backTranslation":  "Back.",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 100%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -1957,17 +1936,17 @@
                         "allowVariant":  false
                     },
                     {
-                        "key":  "shipTrophyIsaMasterworkUnlockEnd::option::001::ship_trophy_isa_masterwork",
-                        "sourceHash":  "4dc8c24acdcd1c8ebb19b76609767c94348b8d892fd6504249da2a30fed1c530",
-                        "source":  "Back.",
-                        "target":  "返回。",
-                        "backTranslation":  "Back.",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "key":  "shipTrophyIsaMasterworkUnlockEnd::option::001::ship_trophy_isa_join_fleet",
+                        "sourceHash":  "ec05fcaef2610684280f099d957efada8c08c269c46c4f1eec57d7c21d0eb921",
+                        "source":  "\"You look like you have something to say.\"",
+                        "target":  "\"你看起來有話想說。\"",
+                        "backTranslation":  "\"You look like you have something to say.\"",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 100%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -2262,6 +2241,69 @@
 
                                    ],
                         "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 100%. Fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteOptionNew::option::001::ship_trophy_isa_pristine_kite",
+                        "sourceHash":  "6d9ac757f38d5f57414cf4dc382e6ef78c58daad5cc0d2dd791f3a06e5a81a5f",
+                        "source":  "\"Isa? Why is the pristine Kite flagged as a priority-one emergency?\"",
+                        "target":  "\"艾薩？為什麼那艘全新的風箏級被標成了最高級緊急事件？\"",
+                        "backTranslation":  "\"Isa? Why has that brand-new Kite been flagged as a top-priority emergency?\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteOptionNew::script::002::SetTooltip::01",
+                        "sourceHash":  "37038075807237f42b2d83b81ceaefd91059569a9878092034d0df85612f04f0",
+                        "source":  "Isa has marked the pristine Kite as a priority-one exhibit.",
+                        "target":  "艾薩已將那艘全新的風箏級標記為最高優先展品。",
+                        "backTranslation":  "Isa has marked the brand-new Kite as a top-priority exhibit.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteOptionSeen::option::001::ship_trophy_isa_pristine_kite",
+                        "sourceHash":  "277be20f7e47e7ddbf2b468d1abdd943942519d49a3edbd15d22cc3bc98b9591",
+                        "source":  "Discuss the pristine Kite.",
+                        "target":  "聊聊那艘全新的風箏級。",
+                        "backTranslation":  "Talk about the brand-new Kite.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -3396,6 +3438,237 @@
 
                                    ],
                         "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 67%. Fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteOpen::text",
+                        "sourceHash":  "0b829256dce3f293a392d46f43819ac05bf7a12b59a66d01d92cc2d55779e544",
+                        "source":  "You find Isa in berth seven.\r\nShe is perched atop the recent pristine Kite you\u0027ve brought in, one boot planted on the wing root and the other dangling over the side. Half the ship\u0027s access panels are open around her, though nothing appears to have actually been removed. A work light has been dragged underneath the fuselage. Three engineers are standing nearby with the slightly helpless expressions of people who made the mistake of asking Isa what she thought of something.\r\nShe spots you.\r\n\"Commander. Commander! You know what this is!? Commander!\"\r\nShe keeps talking before you can answer.\r\n\"A pristine Kite. An actual, unmolested, luxury Kite! This one still has the maker\u0027s lacquer under the access panels!\"\r\nShe drops through the open canopy so quickly that for a moment only her boots are visible.\r\n\"Look at this seat!\"\r\nHer voice is muffled now, projected enthusiastically from somewhere inside the cockpit.\r\n\"That is real leather! Real. Leather. Full-grain, hand-stitched, properly sprung! Cows went extinct in the Sector eighty cycles ago! This might be the last bit of real leather outside of an Eventide hovercar!\"\r\nYou lean over the canopy.\r\nIsa has both hands pressed reverently against the pilot\u0027s seat.\r\n\"And look at the wear! Somebody actually used this thing. See the creasing here? Natural compression. No vat-grown utility hide, no stamped polymer pretending to have pores. This was an animal.\"\r\nShe pauses.\r\n\"Probably a very expensive animal.\"\r\nShe twists around and sweeps a hand toward the controls.\r\n\"The pilot\u0027s console is wood! Carved Gilead wood! Somebody selected the grain, shaped it around the instrument binnacle, inlaid the switch labels in brass, and then polished it until—\"\r\nShe runs a sleeve over one section, squints at her reflection, then immediately buffs away the mark she just made.\r\n\"—until you can practically shave in it. Every toggle has the same resistance. Every dial has a mechanical stop. The switches have little felt dampers underneath them so they don\u0027t click too loudly at night.\"\r\nShe flips one.\r\nClick.\r\nIsa beams.\r\n\"Listen to that.\"\r\nYou listen.",
+                        "target":  "你在七號泊位找到了艾薩。\r\n她正高高坐在你最近帶回來的那艘全新的風箏級上，一隻靴子踩著翼根，另一隻懸在船身外側晃呀晃。她周圍有一半的檢修面板都敞開著，不過看起來並沒有真的拆下什麼東西。一盞工作燈被拖到了機身底下。三名工程師站在旁邊，臉上帶著些許無助，顯然是犯了一個錯：問了艾薩對某樣東西的看法。\r\n她看見了你。\r\n\"指揮官。指揮官！你知道這是什麼嗎！？指揮官！\"\r\n你還來不及回答，她就繼續說了下去。\r\n\"一艘全新的風箏級。貨真價實、沒被人亂動過的豪華版風箏級！這艘的檢修面板底下還留著原廠的漆！\"\r\n她從敞開的座艙罩鑽了進去，快到有那麼一瞬間只看得見她的靴子。\r\n\"快看這張座椅！\"\r\n她的聲音變得悶悶的，興高采烈地從駕駛艙深處傳來。\r\n\"這是真皮！真。皮。全粒面、手工縫製、彈簧也裝得一絲不苟！牛在八十個週期前就已經在星區絕種了！除了 Eventide 的懸浮車以外，這說不定就是最後一塊真皮了！\"\r\n你從座艙邊緣探頭往裡看。\r\n艾薩正用雙手虔誠地按著駕駛座。\r\n\"再看看這磨損！真的有人用過它。看到這裡的摺痕了嗎？自然壓出來的。不是培養槽長出來的實用皮料，也不是壓了花紋假裝有毛孔的聚合物。這可是一頭動物。\"\r\n她停頓了一下。\r\n\"大概還是一頭非常貴的動物。\"\r\n她扭過身子，朝操控裝置揮了揮手。\r\n\"駕駛控制台是木頭做的！雕花的 Gilead 木材！有人特地挑了木紋，順著儀表罩的形狀雕出來，用黃銅鑲嵌開關標籤，然後一直拋光，直到——\"\r\n她用袖子抹過其中一塊，瞇眼看了看自己的倒影，又立刻把剛留下的痕跡擦掉。\r\n\"——直到你幾乎能對著它刮鬍子。每個撥桿的阻力都一樣。每個旋鈕都有機械限位。開關底下還墊了小小的毛氈緩衝墊，免得晚上喀噠聲太大。\"\r\n她撥了一個。\r\n喀噠。\r\n艾薩笑得燦爛。\r\n\"你聽聽。\"\r\n你聽了聽。",
+                        "backTranslation":  "You find Isa in berth seven.\r\nShe sits high on the brand-new Kite you recently brought back, one boot on the wing root and the other dangling outside. Half the access panels around her are open, though nothing seems to have really been removed. A work light has been dragged under the fuselage. Three engineers stand nearby looking a little helpless, having made the mistake of asking Isa her opinion of something.\r\nShe sees you.\r\n\"Commander. Commander! Do you know what this is!? Commander!\"\r\nShe goes on before you can answer.\r\n\"A brand-new Kite. A genuine, untampered, luxury Kite! This one still has the factory lacquer under the access panels!\"\r\nShe ducks through the open canopy so fast that for a moment only her boots are visible.\r\n\"Look at this seat!\"\r\nHer voice is muffled, coming cheerfully from deep in the cockpit.\r\n\"This is real leather! Real. Leather. Full-grain, hand-stitched, properly sprung! Cows went extinct in the Sector eighty cycles ago! Apart from Eventide hovercars, this may be the last real leather!\"\r\nYou peer in over the canopy edge.\r\nIsa presses both hands reverently on the pilot\u0027s seat.\r\n\"And look at the wear! Someone really used it. See the creases? Pressed naturally. Not vat-grown utility hide, not polymer stamped to fake pores. This was an animal.\"\r\nShe pauses.\r\n\"Probably a very expensive animal.\"\r\nShe twists and waves at the controls.\r\n\"The pilot\u0027s console is wood! Carved Gilead wood! Someone chose the grain, shaped it to the instrument binnacle, inlaid the switch labels in brass, then polished it until--\"\r\nShe wipes one part with her sleeve, squints at her reflection, and at once rubs off the mark she left.\r\n\"--until you can almost shave in it. Every toggle has equal resistance. Every dial has a mechanical stop. There are little felt dampers under the switches so they do not click too loudly at night.\"\r\nShe flips one.\r\nClick.\r\nIsa beams.\r\n\"Listen to that.\"\r\nYou listen.",
+                        "status":  "draft",
+                        "confidence":  "medium",
+                        "issues":  [
+                                       "\"Pristine\" rendered as brand-new/as-new; confirm the preferred wording for this special hull."
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteOpen::option::001::ship_trophy_isa_pristine_kite_clicked",
+                        "sourceHash":  "a1f2e83f32ee024a283454ba5be2a5d160bd58c48ba05a5b4961985818ddaa07",
+                        "source":  "\"Yes. It clicked.\"",
+                        "target":  "\"嗯。它喀噠了一聲。\"",
+                        "backTranslation":  "\"Yes. It clicked.\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteClicked::text",
+                        "sourceHash":  "42f9b946570b2757b39f9b684a721349acb7613ad7aa118463e204d823307e2a",
+                        "source":  "\"Exactly.\"\r\nShe disappears beneath the console.\r\n\"And the wiring harness is laced!\"\r\nA moment later she resurfaces.\r\nIsa is speaking faster now.\r\n\"The sleeping quarters have two proper berths, sound insulation, a fold-down table that does not block the hatch, a wardrobe deep enough for an actual coat, and a washroom where the shower does not share plumbing with the reactor coolant loop—\"\r\nShe catches you by the sleeve and drags you toward the rear compartment.\r\n\"Look--\"\r\nThere is, indeed, a wardrobe.\r\nIsa opens it.\r\nIt contains three wooden hangers.\r\n\"Wooden hangers.\"\r\nShe looks at you meaningfully.\r\nYou look back at her.\r\n\"Commander! They brought trees into space so your jacket wouldn\u0027t get shoulder bumps.\"\r\nShe moves on before you can formulate a response.\r\n\"The galley has a heat surface with six actual temperature settings instead of LOW, HIGH, and REACTOR INCIDENT. The drawers have felt-lined runners. The cabinet doors stay shut under thrust because they have proper brass catches instead of magnets.\"\r\nShe pulls open a narrow compartment.\r\n\"And this...\"\r\nInside is a fitted rack holding four crystal glasses.\r\nIsa lifts one toward the overhead light.\r\n\"A drinks cabinet.\"\r\nYour bodyguards, for once, behind you murmur appreciatively.\r\nShe sets it back with both hands.\r\nShe is already moving toward the engine room.\r\n\"And we haven\u0027t even gotten to the drive!\"",
+                        "target":  "\"沒錯。\"\r\n她消失在控制台底下。\r\n\"而且線束是手工綁紮的！\"\r\n片刻之後，她又冒了出來。\r\n艾薩的語速更快了。\r\n\"寢艙有兩張像樣的床位，有隔音層，有一張不會擋住艙門的摺疊桌，衣櫃深到能掛一件真正的大衣，還有一間盥洗室，裡面淋浴的管線沒有跟反應爐冷卻迴路共用——\"\r\n她抓住你的袖子，把你拖向後艙。\r\n\"你看——\"\r\n那裡確實有一個衣櫃。\r\n艾薩打開了它。\r\n裡面有三個木製衣架。\r\n\"木衣架。\"\r\n她意味深長地看著你。\r\n你也看著她。\r\n\"指揮官！他們把樹帶上了太空，就為了不讓你的外套肩膀鼓起來。\"\r\n你還沒想好該怎麼回應，她已經移往下一處了。\r\n\"廚房的加熱檯有六段真正的溫度設定，而不是低、高和反應爐事故。抽屜滑軌襯了毛氈。櫥櫃門在推進時也不會彈開，因為用的是正規的黃銅門扣，不是磁鐵。\"\r\n她拉開一個狹窄的隔間。\r\n\"還有這個……\"\r\n裡面是一個量身打造的架子，固定著四只水晶杯。\r\n艾薩拿起一只，對著頂燈端詳。\r\n\"酒櫃。\"\r\n你身後的保鑣們難得發出了讚賞的低語。\r\n她用雙手把杯子放了回去。\r\n她已經往引擎室走去了。\r\n\"而且我們都還沒講到推進系統呢！\"",
+                        "backTranslation":  "\"Exactly.\"\r\nShe vanishes under the console.\r\n\"And the wiring harness is hand-laced!\"\r\nA moment later she pops back up.\r\nIsa is talking faster.\r\n\"The sleeping quarters have two decent berths, sound insulation, a folding table that does not block the hatch, a wardrobe deep enough for a real coat, and a washroom whose shower plumbing is not shared with the reactor coolant loop--\"\r\nShe grabs your sleeve and drags you to the rear compartment.\r\n\"Look--\"\r\nThere is indeed a wardrobe.\r\nIsa opens it.\r\nInside are three wooden hangers.\r\n\"Wooden hangers.\"\r\nShe looks at you meaningfully.\r\nYou look at her.\r\n\"Commander! They brought trees into space so your jacket shoulders would not get bumps.\"\r\nBefore you can think of a reply she has moved on.\r\n\"The galley heat surface has six real temperature settings, instead of low, high and reactor accident. The drawer runners are felt-lined. The cabinet doors stay shut under thrust because they use proper brass catches, not magnets.\"\r\nShe pulls open a narrow compartment.\r\n\"And this...\"\r\nInside is a fitted rack holding four crystal glasses.\r\nIsa lifts one to the overhead light.\r\n\"A drinks cabinet.\"\r\nYour bodyguards behind you, for once, murmur approval.\r\nShe puts the glass back with both hands.\r\nShe is already walking to the engine room.\r\n\"And we have not even got to the drive yet!\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteClicked::option::001::ship_trophy_isa_pristine_kite_seat",
+                        "sourceHash":  "38bfc4c36a6fa956691ba93aa236ee6593d11ffab0eea067f694144d2766a11b",
+                        "source":  "Find a seat and hopefully a drink.",
+                        "target":  "找個位子坐下，最好再來杯酒。",
+                        "backTranslation":  "Find a seat, ideally with a drink.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteSeat::text",
+                        "sourceHash":  "6d4da3cbc44d64fa01e5514e78105cea13d0a2cc8cb124b6e68e53c9ebc32ff7",
+                        "source":  "After getting an impromptu tour of the Kite\u0027s drink cabinet, you manage to salvage both.\r\nIsa continues.\r\nIsa spends eleven minutes explaining the machining tolerances on the cabin door hinges.\r\nThen seventeen on the atmospheric system.\r\nThen she starts on the engines.\r\nYou lose to Yvan at chess960.\r\nTwice.\r\nDamn it.\r\nBy the time Isa finally finishes, it has been over an hour.\r\nShe stands in the middle of the cabin, flushed from excitement, surrounded by open schematics and an audience of engineers who have either become genuinely invested or simply accepted that escape is no longer possible.\r\n\"So.\"\r\nIsa clasps her hands behind her back.\r\n\"You get it?\"\r\nShe gestures around the tiny ship.\r\n\"What do you think, Commander?\"",
+                        "target":  "在風箏級的酒櫃前臨時參觀了一番之後，你總算兩樣都弄到手了。\r\n艾薩繼續講著。\r\n艾薩花了十一分鐘解說艙門鉸鏈的加工公差。\r\n接著花了十七分鐘講大氣系統。\r\n然後她開始講引擎。\r\n你在 Chess960 裡輸給了伊凡。\r\n兩次。\r\n可惡。\r\n等艾薩終於講完，已經過了一個多小時。\r\n她站在船艙中央，興奮得滿臉通紅，四周是攤開的設計圖和一群工程師聽眾：他們要不是真的聽得入迷，就是乾脆認清了已經無路可逃。\r\n\"所以。\"\r\n艾薩把雙手背在身後。\r\n\"你懂了吧？\"\r\n她朝這艘小船四周比劃了一下。\r\n\"你覺得怎麼樣，指揮官？\"",
+                        "backTranslation":  "After an impromptu visit to the Kite\u0027s drinks cabinet, you finally get hold of both.\r\nIsa keeps talking.\r\nIsa spends eleven minutes on the machining tolerances of the cabin door hinges.\r\nThen seventeen minutes on the atmospheric system.\r\nThen she starts on the engines.\r\nYou lose to Yvan at Chess960.\r\nTwice.\r\nDamn it.\r\nBy the time Isa is finally done, over an hour has passed.\r\nShe stands mid-cabin, flushed with excitement, surrounded by open schematics and an audience of engineers who are either truly absorbed or have simply accepted there is no escape.\r\n\"So.\"\r\nIsa clasps her hands behind her back.\r\n\"You get it?\"\r\nShe gestures around the little ship.\r\n\"What do you think, Commander?\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteSeat::option::001::ship_trophy_isa_pristine_kite_modspec",
+                        "sourceHash":  "001141e87d320386b4f79eac9a8615c7c4cf36b75c63f0e1730f0af1bd562566",
+                        "source":  "\"So what kind of modspec are you going to extract from this?\"",
+                        "target":  "\"那你打算從它身上提取什麼樣的船體改裝規格？\"",
+                        "backTranslation":  "\"So what kind of modspec do you plan to extract from it?\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteModspec::text",
+                        "sourceHash":  "b83408b630fd38b17329bfc3161f7e535d9a48bef7f171a51515afb4b5c406fb",
+                        "source":  "Isa gasps.\r\n\"How dare you.\" She looks genuinely appalled.\r\n\"Commander. We are not dissecting it.\"",
+                        "target":  "艾薩倒抽了一口氣。\r\n\"你怎麼敢。\"她看起來是真的嚇壞了。\r\n\"指揮官。我們不會解剖它的。\"",
+                        "backTranslation":  "Isa gasps.\r\n\"How dare you.\" She looks truly appalled.\r\n\"Commander. We are not going to dissect it.\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteModspec::option::001::ship_trophy_isa_pristine_kite_protest",
+                        "sourceHash":  "6662091b5973fbec4e72b7caf923c9bceffcc6bd629a553e79c0c18d9a873a56",
+                        "source":  "\"I didn\u0027t say dissect—\"",
+                        "target":  "\"我沒說要解剖——\"",
+                        "backTranslation":  "\"I did not say dissect--\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteProtest::text",
+                        "sourceHash":  "d7a3fe029daaab0d85fc2f9b921cb1ef92acb99dbe1f94899a3cd108352ab58d",
+                        "source":  "\"Never! I won\u0027t let you!\"",
+                        "target":  "\"休想！我不會讓你得逞的！\"",
+                        "backTranslation":  "\"Never! I will not let you get away with it!\"",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteProtest::option::001::ship_trophy_isa_uniques",
+                        "sourceHash":  "45bb1beb07d9ae9e0e5e2125687bb46e5285303275aed9dba66edddcbb0155d1",
+                        "source":  "[You slowly back away.]",
+                        "target":  "[你慢慢向後退開。]",
+                        "backTranslation":  "[You slowly back away.]",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPristineKiteProtest::option::002::ship_trophy_isa_close",
+                        "sourceHash":  "d50a20d9aa5a6cd4c12062faf674fef73594d9b83010f908a49f9e4397d79536",
+                        "source":  "Cut the comm link.",
+                        "target":  "切斷通訊連結。",
+                        "backTranslation":  "Cut the comm link.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -4583,16 +4856,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaSubtypeCommentKnights::text",
-                        "sourceHash":  "3fbbfd88a22586fced46b4cdd6c3cb5e7f244efdf37f6a78fa038f6969e1f720",
-                        "source":  "\"This family has its own habits,\" Isa says. \"Get enough examples into our network and the design patterns start showing through.\"",
-                        "target":  "\"這個家族有自己的習慣，\"艾薩說。\"只要讓我們的網路累積足夠的範例，設計模式就會逐漸顯現出來。\"",
-                        "backTranslation":  "\" This family has its own customs, said Aisa. \" As long as we allow our network to accumulate enough examples, design patterns will gradually emerge. \"",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "sourceHash":  "241ad91e0fd85fe36c0cef12c99c40f7869fb4c277a1e4a82bcf98d7249cc377",
+                        "source":  "\"The gallant Knights,\" Isa says. \"Their ships are a testament to their unwavering spirit. They\u0027re also a tremendous pain. Do you know how annoying it is to refit all that modular armor after every single battle?\"\r\nIsa is getting visibly agitated. \"The overtime alone is a nightmare!\"",
+                        "target":  "\"英勇的騎士們，\"艾薩說。\"他們的艦船見證了他們堅定不移的精神。同時也麻煩得要命。你知道每打完一仗都得重新整備那一大堆模組化裝甲有多煩人嗎？\"\r\n艾薩明顯越說越激動。\"光是加班就是一場惡夢！\"",
+                        "backTranslation":  "\"The gallant knights,\" Isa says. \"Their ships bear witness to their unwavering spirit. They are also a huge pain. Do you know how annoying it is to refit all that modular armor after every battle?\"\r\nIsa is visibly getting more agitated. \"The overtime alone is a nightmare!\"",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 50%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -4604,16 +4877,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaSubtypeCommentUaf::text",
-                        "sourceHash":  "3fbbfd88a22586fced46b4cdd6c3cb5e7f244efdf37f6a78fa038f6969e1f720",
-                        "source":  "\"This family has its own habits,\" Isa says. \"Get enough examples into our network and the design patterns start showing through.\"",
-                        "target":  "\"這個家族有自己的習慣，\"艾薩說。\"只要讓我們的網路累積足夠的範例，設計模式就會逐漸顯現出來。\"",
-                        "backTranslation":  "\" This family has its own customs, said Aisa. \" As long as we allow our network to accumulate enough examples, design patterns will gradually emerge. \"",
-                        "status":  "machine-reviewed",
+                        "sourceHash":  "bc67f44b3d2d8b0fde3dcd275729150c17440ba13cff0625ae7a9d5fea6eca1e",
+                        "source":  "\"What a strange set of ships,\" Isa says, slowly turning the model around. \"A strange doctrine for a weirdly intense people. Everything\u0027s specialized, everything\u0027s expensive, and somehow they still found room for another missile rack or flight deck. Cruiser school, by any other name.\"",
+                        "target":  "\"真是一批奇怪的艦船，\"艾薩一邊說，一邊慢慢轉動著模型。\"奇怪的學說，配上一群莫名狂熱的人。樣樣都專門化，樣樣都昂貴，可他們偏偏還能再塞進一組飛彈架或飛行甲板。說到底，就是換了個名字的巡洋艦學派。\"",
+                        "backTranslation":  "\"What an odd set of ships,\" Isa says, slowly turning the model. \"An odd doctrine for an inexplicably intense people. Everything is specialized, everything is expensive, yet somehow they can still fit another missile rack or flight deck. In the end, cruiser school under another name.\"",
+                        "status":  "draft",
                         "confidence":  "medium",
                         "issues":  [
-
+                                       "\"Cruiser school, by any other name\" is a doctrine idiom; confirm the intended reference."
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 50%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -4625,16 +4898,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaSubtypeCommentIronShell::text",
-                        "sourceHash":  "3fbbfd88a22586fced46b4cdd6c3cb5e7f244efdf37f6a78fa038f6969e1f720",
-                        "source":  "\"This family has its own habits,\" Isa says. \"Get enough examples into our network and the design patterns start showing through.\"",
-                        "target":  "\"這個家族有自己的習慣，\"艾薩說。\"只要讓我們的網路累積足夠的範例，設計模式就會逐漸顯現出來。\"",
-                        "backTranslation":  "\" This family has its own customs, said Aisa. \" As long as we allow our network to accumulate enough examples, design patterns will gradually emerge. \"",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "sourceHash":  "bd33d81e25514a5d263724ba768fbab2869a7f8a024376452455af5b8fccbdd4",
+                        "source":  "\"You can tell these grew out of Hegemony hulls,\" Isa says. \"Same bones, same obsession with armor and reliability. But there\u0027s an edge to everything they do with it. Like a sword in mid-swing.\"",
+                        "target":  "\"看得出來，這些船是從霸主的船體發展而來的，\"艾薩說。\"同樣的骨架，同樣執著於裝甲和可靠性。但他們做的每件事都帶著一股鋒芒。就像一把揮到半途的劍。\"",
+                        "backTranslation":  "\"You can see these ships developed from Hegemony hulls,\" Isa says. \"Same skeleton, same obsession with armor and reliability. But everything they do carries an edge. Like a sword mid-swing.\"",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 50%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -4646,16 +4919,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaSubtypeCommentRemnant::text",
-                        "sourceHash":  "3fbbfd88a22586fced46b4cdd6c3cb5e7f244efdf37f6a78fa038f6969e1f720",
-                        "source":  "\"This family has its own habits,\" Isa says. \"Get enough examples into our network and the design patterns start showing through.\"",
-                        "target":  "\"這個家族有自己的習慣，\"艾薩說。\"只要讓我們的網路累積足夠的範例，設計模式就會逐漸顯現出來。\"",
-                        "backTranslation":  "\" This family has its own customs, said Aisa. \" As long as we allow our network to accumulate enough examples, design patterns will gradually emerge. \"",
-                        "status":  "machine-reviewed",
+                        "sourceHash":  "82f327461128a7846e1e0aae8144bc45f25c77e4b215d5678164b879249d51c4",
+                        "source":  "\"These are fun,\" Isa says. \"No crew spaces. No access corridors unless a machine actually needs one. No pretending a human being might ever have to repair it.\" She taps the model. \"I\u0027m no Luddite, Commander. AI has its own voice, even in ship design. I aim to hear it.\"",
+                        "target":  "\"這些可有趣了，\"艾薩說。\"沒有船員艙室。除非有機器真的需要，否則連檢修通道都沒有。也不會假裝哪天會有人類來修它。\"她敲了敲模型。\"我可不是盧德信徒，指揮官。人工智慧有它自己的聲音，就算在艦船設計上也一樣。我想聽聽看。\"",
+                        "backTranslation":  "\"These are fun,\" Isa says. \"No crew quarters. No access corridors unless a machine really needs one. No pretending that a human will ever come to repair it.\" She taps the model. \"I am no follower of Ludd, Commander. AI has its own voice, even in ship design. I want to hear it.\"",
+                        "status":  "draft",
                         "confidence":  "medium",
                         "issues":  [
-
+                                       "\"Luddite\" double meaning (technophobe / follower of Ludd) is only partly preserved."
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 50%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -4667,16 +4940,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaSubtypeCommentDerelict::text",
-                        "sourceHash":  "3fbbfd88a22586fced46b4cdd6c3cb5e7f244efdf37f6a78fa038f6969e1f720",
-                        "source":  "\"This family has its own habits,\" Isa says. \"Get enough examples into our network and the design patterns start showing through.\"",
-                        "target":  "\"這個家族有自己的習慣，\"艾薩說。\"只要讓我們的網路累積足夠的範例，設計模式就會逐漸顯現出來。\"",
-                        "backTranslation":  "\" This family has its own customs, said Aisa. \" As long as we allow our network to accumulate enough examples, design patterns will gradually emerge. \"",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "sourceHash":  "ad8407b075fd98badd18e3af25a6d4fa1b330464b5dbf74cb4e9b70806dd6741",
+                        "source":  "\"These look crude until you start comparing them,\" Isa says. \"Then you realize the weaknesses repeat. Same compromises, same limitations, across hulls that had no reason to share them.\" She turns the model over in her hands. \"The Domain did this on purpose. Why would you deliberately hobble an Explorarium fleet?\" She stares at it for another moment. \"Hm. Well. I fixed the obvious parts.\"",
+                        "target":  "\"這些船看起來很粗糙，直到你開始把它們放在一起比較，\"艾薩說。\"然後你就會發現，弱點是重複的。同樣的妥協，同樣的限制，出現在一批根本沒理由相同的船體上。\"她把模型在手裡翻了個面。\"人之領是故意這麼做的。為什麼要刻意削弱一支勘探者艦隊？\"她又盯著它看了一會兒。\"嗯。算了。明顯的地方我都修好了。\"",
+                        "backTranslation":  "\"These ships look crude until you start comparing them,\" Isa says. \"Then you find that the weaknesses repeat. The same compromises, the same limits, on hulls with no reason to be alike.\" She turns the model over in her hands. \"The Domain did this deliberately. Why deliberately weaken an Explorarium fleet?\" She stares at it a while longer. \"Hm. Well. I fixed the obvious parts.\"",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 50%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -5486,16 +5759,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaJoinReady::text",
-                        "sourceHash":  "9f1592f302235ad43c2eefcb76a2041c6d9232ab4b46c048bfad130cb41a1006",
-                        "source":  "For once, Isa has no slate in her hands. No schematics, no lists, no half-disassembled parts balanced on the furniture. Just a travel case at her feet and a hard little smile she is trying, unsuccessfully, to hide.\r\n\"The Hall can run without me staring over its shoulder now,\" she says. \"Every ledger is clean. Every weird old hull has taught us what it was going to teach from a dock. So if you\u0027ll have me, Captain, I want to join you. I want to see what legacies looks like when they\u0027re being made.\"",
-                        "target":  "難得一見，艾薩手中沒有石板。沒有設計圖、沒有清單、也沒有半拆解的零件堆在家具上。 腳邊只有一個旅行箱，以及她試圖隱藏卻未能如願的那抹堅毅而微帶苦澀的笑容。\r\n\"現在榮耀大廳已經不需要我時刻在背後監督了，\" 她說道。 \"每本帳簿都一塵不染。每一艘古怪的老船體，都已在碼頭上將它該傳授的知識教給了我們。所以，船長，如果您願意接納我，我想加入您的行列。 我想親眼見證傳奇在鑄就之際的模樣。\"",
-                        "backTranslation":  "It was a rare sight: Aisa wasn’t holding a tablet. There were no blueprints, no lists, and no pile of partially disassembled parts scattered across the furniture. At her feet lay only a suitcase and that determined, slightly bitter smile she’d tried—but failed—to hide.\r\n\" The Hall of Glory no longer needs me to be constantly watching over it from behind, \" she said. \" Every ledger is spotless. Every quirky old hull has already taught us the lessons it was meant to impart at the dock. So, Captain, if you’re willing to accept me, I’d like to join your crew. I want to witness with my own eyes what a legend looks like as it’s being forged. \"",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "sourceHash":  "76db29c32b46eab47e3819f012b780bfaaab569c7e78ca6d117767deab025bac",
+                        "source":  "\"Well, Commander, if it\u0027s not too much to ask. Can you come by here later today? Give me some time.\"\r\nSeveral hours later, you find yourself in the workshop again. The place is quiet, save for the occasional clink of a tool against metal. The air smells faintly of oil and solder.\r\nFor once, Isa has no slate in her hands. No schematics, no lists, no half-disassembled parts balanced on the furniture. Just a travel case at her feet and a hard little smile she is trying, unsuccessfully, to hide.\r\n\"My greatest work is finished,\" she says. \"The Hall can run without me staring over its shoulder now. So if you\u0027ll have me, Captain, I want to join you. I want to see what legacies look like while they\u0027re being made.\"",
+                        "target":  "\"那個，指揮官，如果不會太過分的話。你今天晚一點能再過來一趟嗎？給我一點時間。\"\r\n幾個小時後，你又來到了工坊。這裡很安靜，只有工具偶爾碰到金屬的叮噹聲。空氣中隱約飄著機油和焊錫的氣味。\r\n難得一見，艾薩手裡沒有拿石板。沒有設計圖，沒有清單，也沒有拆到一半的零件搖搖欲墜地擱在家具上。只有腳邊的一只旅行箱，以及一抹她想藏卻沒藏住的、倔強的淺笑。\r\n\"我最偉大的作品已經完成了，\"她說。\"現在就算沒有我在背後盯著，殿堂也能照常運作。所以，如果你願意收下我，艦長，我想加入你。我想看看傳奇正在被創造時是什麼模樣。\"",
+                        "backTranslation":  "\"Um, Commander, if it is not too much. Could you come by again later today? Give me a bit of time.\"\r\nHours later you are back in the workshop. It is quiet, with only the occasional clink of a tool on metal. The air smells faintly of machine oil and solder.\r\nFor once Isa holds no slate. No schematics, no lists, no half-dismantled parts teetering on the furniture. Only a travel case at her feet and a stubborn little smile she tries and fails to hide.\r\n\"My greatest work is finished,\" she says. \"The Hall can now run without me watching over it. So if you will have me, Captain, I want to join you. I want to see what legends look like while they are being made.\"",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 43%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -5675,16 +5948,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaJoinIncomplete::text",
-                        "sourceHash":  "6d2aa7234d0dbc86840a91954c35bbcdfc795f20e69bda32f695c06677119669",
-                        "source":  "The Hall of Triumph is not quite ready for Isa to leave her workshop yet.",
-                        "target":  "凱旋殿堂目前尚未準備好讓艾薩離開她的工作坊。",
-                        "backTranslation":  "The Hall of Triumph is not yet ready to let Aisa leave her workshop.",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "sourceHash":  "35eae69afa32cbc3c73dd2f05d8b74840fd8d1a521ad75d9a2a8586715fe4c59",
+                        "source":  "Isa will be ready to leave her workshop after she finishes Awe.",
+                        "target":  "等艾薩完成敬畏之後，她就能放心離開工坊了。",
+                        "backTranslation":  "Once Isa has finished Awe, she will be ready to leave her workshop.",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 78%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -5906,16 +6179,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaJoinConfirmIncomplete::text",
-                        "sourceHash":  "6d2aa7234d0dbc86840a91954c35bbcdfc795f20e69bda32f695c06677119669",
-                        "source":  "The Hall of Triumph is not quite ready for Isa to leave her workshop yet.",
-                        "target":  "凱旋殿堂目前尚未準備好讓艾薩離開她的工作坊。",
-                        "backTranslation":  "The Hall of Triumph is not yet ready to let Aisa leave her workshop.",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "sourceHash":  "35eae69afa32cbc3c73dd2f05d8b74840fd8d1a521ad75d9a2a8586715fe4c59",
+                        "source":  "Isa will be ready to leave her workshop after she finishes Awe.",
+                        "target":  "等艾薩完成敬畏之後，她就能放心離開工坊了。",
+                        "backTranslation":  "Once Isa has finished Awe, she will be ready to leave her workshop.",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 78%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -6431,16 +6704,16 @@
                     },
                     {
                         "key":  "shipTrophyIsaHallCompletion::text",
-                        "sourceHash":  "3ad750bb5d2028c98fef80b0f4f9f561eda98ca69e56b9b5d33386c0cc864662",
-                        "source":  "A private channel opens on the fleet\u0027s command display. Isa is standing only a few steps away, but she has routed a live gallery feed from $shipTrophyIsaCompletionHomeName across the screen before saying anything.\r\nThe view settles on ranks of restored hulls beneath the gallery lights, each faction\u0027s doctrine preserved in steel, circuitry, and old scars.\r\n\"I wanted to see it from out here,\" Isa says at last. \"The whole thing at once. One last time, before I leave.\"\r\n\"You\u0027ve done it, Captain. The Hall of Triumph is done. Not finished, mind you; places like this are never finished. But every core ledger is preserved under one roof. Not under war, but peace.\"\r\nIsa glances from the distant gallery to the fleet around you. \"The Hall can preserve what came before. From here on, we get to make what comes next. Thank you for giving me a place in it.\"",
-                        "target":  "艦隊指揮螢幕上開啟了一個私人頻道。艾薩就站在幾步之外，但在開口之前，她已將來自 $shipTrophyIsaCompletionHomeName 的現場畫廊畫面傳輸到螢幕上。\r\n畫面定格在觀景台燈光下的修復船體行列，各陣營的戰略理念皆銘刻於鋼鐵、電路與舊傷疤之中。\r\n\"我想從這裡看一看，\" 艾薩終於開口說道。\"把整幅景象一次盡收眼底。 在我離開之前，最後一次。\"\r\n\"您做到了，艦長。凱旋殿堂已經完成。請注意，這並非完工；像這樣的地方永遠不會完工。 但每本核心賬簿都已安然保存於同一屋簷下。不是在戰火之中，而是在和平之下。\"\r\n艾薩的目光從遠處的廊廳掃向你周圍的艦隊。\"這座大廳能保存過往的一切。 從此以後，我們將共同開創未來。感謝您讓我能在其中佔有一席之地。\"",
-                        "backTranslation":  "A private channel opened on the fleet command screen. Isa stood just a few steps away, but before she could speak, she had already transmitted the live feed from $shipTrophyIsaCompletionHomeName’s gallery to the screen. The\r\nfeed was frozen on a row of ships undergoing repairs beneath the observation deck’s lights, the strategic philosophies of each faction etched into the steel, circuitry, and old scars.\r\n\" I’d like to take a look from here, \" Isa finally said. \" To take in the entire scene at once. One last time, before I leave. \"\r\n\" You’ve done it, Captain. The Hall of Triumph is complete. Please note, this is not the end; a place like this is never truly finished. But every Core Ledger has been safely preserved under one roof—not amidst the flames of war, but in peace. \"\r\nAisa’s gaze swept from the distant hallways to the fleet surrounding you. \" This hall preserves all of the past. From now on, we will forge the future together. Thank you for allowing me to have a place within it. \"",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "sourceHash":  "cc8bdae86a83389498e30eaae3037fddd6f3fb61caf57db26fef325e83cdc5d6",
+                        "source":  "A private channel opens on the fleet\u0027s command display. Isa is standing only a few steps away, but she has routed a live gallery feed from $shipTrophyIsaCompletionHomeName across the screen before saying anything.\r\nThe view settles on ranks of restored hulls beneath the gallery lights, each faction\u0027s doctrine preserved in steel, circuitry, and old scars.\r\n\"I wanted to see it from out here,\" Isa says at last. \"The whole thing at once, for the first time.\"\r\n\"You\u0027ve done it, Captain. The Hall of Triumph is done. Not finished, mind you; places like this are never finished. But every core ledger in the history of the Sector is preserved under one roof. Not under war, but peace.\"\r\nIsa glances from the distant gallery to the fleet around you. \"The Hall can preserve what came before. From here on, we get to make what comes next. Thank you for giving me a place in it.\"",
+                        "target":  "艦隊指揮螢幕上開啟了一個私人頻道。艾薩就站在幾步之外，但她在開口之前，先把來自 $shipTrophyIsaCompletionHomeName 的展廳即時畫面投到了螢幕上。\r\n畫面停在展廳燈光下一排排修復完畢的船體上，各個勢力的學說都保存在鋼鐵、電路與舊日的傷痕之中。\r\n\"我想從外面這裡看看它，\"艾薩終於開口。\"第一次，把它整個收進眼底。\"\r\n\"你做到了，艦長。凱旋殿堂落成了。不過先說好，這不算完工；像這樣的地方永遠不會完工。但星區歷史上每一本核心帳簿，如今都保存在同一個屋簷下。不是因為戰爭，而是因為和平。\"\r\n艾薩的目光從遠方的展廳移向你周圍的艦隊。\"殿堂可以保存過去的一切。從現在起，未來由我們來創造。謝謝你讓我在其中有一席之地。\"",
+                        "backTranslation":  "A private channel opens on the fleet command display. Isa stands only a few steps away, but before speaking she puts a live gallery feed from $shipTrophyIsaCompletionHomeName on the screen.\r\nThe view rests on rows of restored hulls under the gallery lights, every faction\u0027s doctrine preserved in steel, circuitry and old scars.\r\n\"I wanted to see it from out here,\" Isa says at last. \"For the first time, the whole of it at once.\"\r\n\"You did it, Captain. The Hall of Triumph is built. Mind you, that does not mean finished; places like this never are. But every core ledger in the Sector\u0027s history is now kept under one roof. Not because of war, but because of peace.\"\r\nIsa\u0027s gaze moves from the distant gallery to the fleet around you. \"The Hall can preserve everything past. From now on, we make the future. Thank you for giving me a place in it.\"",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 60%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -7029,6 +7302,27 @@
                                        "Automated back-translation retained less than 34% of the source content vocabulary; check for semantic drift."
                                    ],
                         "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 0%. Fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyGalleryColonyOption::option::001::ship_trophy_gallery_open",
+                        "sourceHash":  "4d01de0b06f5d5a616d7e3b9f89f792035a385ef04a4191cba29fc9fab2e69ef",
+                        "source":  "Visit the Ship Gallery.",
+                        "target":  "參觀艦船展廳。",
+                        "backTranslation":  "Visit the Ship Gallery.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -8593,59 +8887,17 @@
                         "allowVariant":  false
                     },
                     {
-                        "key":  "shipTrophyGanEdenHypershuntPatherFight::option::001::ship_trophy_gan_eden_hypershunt_engage",
-                        "sourceHash":  "9d383ded35386edfa63682bb17e7de3c20b7ca6032c00191113991c9ba195851",
-                        "source":  "Engage.",
-                        "target":  "開始。",
-                        "backTranslation":  "Let\u0027s begin.",
-                        "status":  "draft",
-                        "confidence":  "low",
-                        "issues":  [
-                                       "Automated back-translation retained less than 34% of the source content vocabulary; check for semantic drift."
-                                   ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 0%. Fluent review still required.",
-                        "traditionalArtFragments":  [
-
-                                                    ],
-                        "artNote":  "",
-                        "allowedLatin":  [
-
-                                         ],
-                        "allowVariant":  false
-                    },
-                    {
-                        "key":  "shipTrophyGanEdenHypershuntPatherFight::option::002::ship_trophy_gan_eden_hypershunt_disengage",
-                        "sourceHash":  "bbe1544f88499979693ec42943ba7d276a0f2387769785849174bfa92b7d0a04",
-                        "source":  "Withdraw.",
-                        "target":  "撤回。",
-                        "backTranslation":  "Withdrawn.",
-                        "status":  "draft",
-                        "confidence":  "low",
-                        "issues":  [
-                                       "Automated back-translation retained less than 34% of the source content vocabulary; check for semantic drift."
-                                   ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 0%. Fluent review still required.",
-                        "traditionalArtFragments":  [
-
-                                                    ],
-                        "artNote":  "",
-                        "allowedLatin":  [
-
-                                         ],
-                        "allowVariant":  false
-                    },
-                    {
-                        "key":  "shipTrophyGanEdenHypershuntPatherFight::script::003::SetTextHighlights::01",
+                        "key":  "shipTrophyGanEdenHypershuntPatherFight::script::002::SetTextHighlights::01",
                         "sourceHash":  "67cd961b470c6f5149e3e2a33e11b10c38497fe22c060b47b43937b2bc7424df",
                         "source":  "[The Luddic Path fleet moves to engage.]",
                         "target":  "[盧德左徑艦隊正移動以展開交戰。]",
-                        "backTranslation":  "[The Ludzu Fleet is moving to engage the enemy.]",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "backTranslation":  "[The Luddic Path fleet is moving to engage.]",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 40%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -8992,59 +9244,17 @@
                         "allowVariant":  false
                     },
                     {
-                        "key":  "shipTrophyGanEdenHypershuntPirateFight::option::001::ship_trophy_gan_eden_hypershunt_engage",
-                        "sourceHash":  "9d383ded35386edfa63682bb17e7de3c20b7ca6032c00191113991c9ba195851",
-                        "source":  "Engage.",
-                        "target":  "開始。",
-                        "backTranslation":  "Let\u0027s begin.",
-                        "status":  "draft",
-                        "confidence":  "low",
-                        "issues":  [
-                                       "Automated back-translation retained less than 34% of the source content vocabulary; check for semantic drift."
-                                   ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 0%. Fluent review still required.",
-                        "traditionalArtFragments":  [
-
-                                                    ],
-                        "artNote":  "",
-                        "allowedLatin":  [
-
-                                         ],
-                        "allowVariant":  false
-                    },
-                    {
-                        "key":  "shipTrophyGanEdenHypershuntPirateFight::option::002::ship_trophy_gan_eden_hypershunt_disengage",
-                        "sourceHash":  "bbe1544f88499979693ec42943ba7d276a0f2387769785849174bfa92b7d0a04",
-                        "source":  "Withdraw.",
-                        "target":  "撤回。",
-                        "backTranslation":  "Withdrawn.",
-                        "status":  "draft",
-                        "confidence":  "low",
-                        "issues":  [
-                                       "Automated back-translation retained less than 34% of the source content vocabulary; check for semantic drift."
-                                   ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 0%. Fluent review still required.",
-                        "traditionalArtFragments":  [
-
-                                                    ],
-                        "artNote":  "",
-                        "allowedLatin":  [
-
-                                         ],
-                        "allowVariant":  false
-                    },
-                    {
-                        "key":  "shipTrophyGanEdenHypershuntPirateFight::script::003::SetTextHighlights::01",
+                        "key":  "shipTrophyGanEdenHypershuntPirateFight::script::002::SetTextHighlights::01",
                         "sourceHash":  "e987df6dd9f16f4eed34d310922dc698ea01deea93d42ceb48f3f641017a818f",
                         "source":  "[The pirate fleet moves to engage.]",
                         "target":  "[海盜艦隊正移動準備交戰。]",
-                        "backTranslation":  "[The pirate fleet is moving into position to engage.]",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "backTranslation":  "[The pirate fleet is moving to engage.]",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 75%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -9875,8 +10085,8 @@
                     },
                     {
                         "key":  "shipTrophyGanEdenHypershuntSurveyCompleteFinal::text",
-                        "sourceHash":  "6bb564ee43140155e48df4fff1c1d074364da5d0dd2fcbbe9e03d5a8c88d24d0",
-                        "source":  "Isa returns to the carrier data.\r\nThe second hypershunt’s signal contains the same concealed routing pattern as the first, shifted by centuries of stellar drift and accumulated error.\r\nShe aligns the two vectors.\r\nThey intersect far beyond the charted systems of the Sector, near its northeastern edge.\nA destination marker appears.\r\nIsa stares at it.\r\n\"That’s where he sent this from.\"\r\nShe enlarges the projection.\r\n\"And whatever he helped build is still there.\"\r\n[The location of Power Transit Gate - Gan Eden has been determined.]\r\n[Objective updated: Find Isaac Leicester.]",
+                        "sourceHash":  "647a857fb2157aa35576206ba0ea5b575ab63fdac85f483dddabff76fa2678fc",
+                        "source":  "Isa returns to the carrier data.\r\nThe second hypershunt’s signal contains the same concealed routing pattern as the first, shifted by centuries of stellar drift and accumulated error.\r\nShe aligns the two vectors.\r\nThey intersect far beyond the charted systems of the Sector, near its northeastern edge.\r\nA destination marker appears.\r\nIsa stares at it.\r\n\"That’s where he sent this from.\"\r\nShe enlarges the projection.\r\n\"And whatever he helped build is still there.\"\r\n[The location of Power Transit Gate - Gan Eden has been determined.]\r\n[Objective updated: Find Isaac Leicester.]",
                         "target":  "艾薩回到航母資料中。\r\n第二條超空間捷徑的訊號中，蘊含著與第一條相同的隱藏路由模式，但因數世紀的恆星漂移與累積誤差而產生位移。\r\n她將兩條向量對齊。\r\n兩者交會點遠在該星區已繪製星系圖之外，靠近其東北邊緣。\n目的地標記浮現。\r\n艾薩凝視著它。\r\n\"那就是他發送這則訊息的地方。\"\r\n她放大投影畫面。\r\n\"而他曾協助建造的任何東西，至今仍在那裡。\"\r\n[已確定動力轉運站 星門 - 伊甸園的位置。]\r\n[任務目標更新：尋找艾薩克·萊斯特。]",
                         "backTranslation":  "Aisa returned to the carrier’s data.\r\nThe signal from the second hyperspace shortcut contained the same hidden routing pattern as the first, but had shifted due to centuries of stellar drift and accumulated error.\r\nShe aligned the two vectors.\r\nTheir intersection point lay far beyond the mapped star chart of that sector, near its northeastern edge.\nThe destination marker appeared.\r\nAisa stared at it.\r\n\" That was where he had sent the message from. \"\r\nShe zoomed in on the projection.\r\n\" And whatever he had helped build was still there. \"\r\n[Location of the Power Transfer Station Stargate - Eden confirmed.]\r\n[Mission objective updated: Locate Isaac Lester.]",
                         "status":  "machine-reviewed",
@@ -10116,6 +10326,48 @@
                                        "Automated back-translation retained less than 34% of the source content vocabulary; check for semantic drift."
                                    ],
                         "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 33%. Fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyGanEdenExternalRingCustodians::text",
+                        "sourceHash":  "1131056caf563731c504400a98028ba9b44e4b5556450d2b4889c20d37f6ac77",
+                        "source":  "The Ivory Custodian Ordo controls the approach to Power Transit Gate - Gan Eden. Its warships hold between your fleet and the active aperture; no transit course is possible while they remain operational.",
+                        "target":  "象牙守護者艦隊控制著通往能量傳輸星門 - 伊甸園的航道。它的戰艦擋在你的艦隊與已啟動的星門開口之間；只要它們仍能作戰，就無法規劃任何穿越航線。",
+                        "backTranslation":  "The Ivory Custodian fleet controls the approach to Power Transit Gate - Gan Eden. Its warships stand between your fleet and the active Gate aperture; while they can still fight, no transit course can be plotted.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyGanEdenExternalRingCustodians::option::001::ship_trophy_gan_eden_ring_leave",
+                        "sourceHash":  "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+                        "source":  "Leave.",
+                        "target":  "離開。",
+                        "backTranslation":  "Leave.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -11282,8 +11534,8 @@
                     },
                     {
                         "key":  "shipTrophyGanEdenEpitaphFive::text",
-                        "sourceHash":  "9d8eac2a9ff5e0c69ac08f764ddbaff3deff9e5a3423c08d2f32512b2948a2a1",
-                        "source":  "RECOVERED PERSONAL LOG\r\nAUTHOR: LEICESTER, ISAAC THOMAS\r\nFILE: LOG — FINAL\r\nI am dying.\r\nI have lived alone in Gan Eden for thirty-six years.\r\nI spent the first several years searching the cities, shelters, maintenance tunnels, and transit stations. I transmitted on every emergency frequency that still worked.\r\nNo one answered. I knew no one would. The last human technicians had left Gan Eden centuries before, when its construction passed entirely to the automated swarms. I was the one who signed off on that order.\r\nI eventually settled in this place I named Galilee, repaired one of the old agricultural houses, and learned to farm. When I was not working, I wandered the shell. I walked through empty cities, forests planted by machines, and coastlines no human being had ever seen. It is a never-ending day here, as if it were before God separated Light from Darkness.\r\nGan Eden remained beautiful.\r\nOh, God.\r\nI also continued trying to restore the Gate connection to Penelope’s Star. At first, I told myself I was trying to rescue my daughter. I admit now that I only want to know whether I killed her.\r\nOh, my daughter.\r\nRebecca wanted to name you Leah.\r\nTo Leah, my beautiful daughter I never knew:\r\nI said I saved you for a future I believed I could build. That was only partly true.\r\nEvery physician told me you could be revived. Every report said your chamber was sound. But whenever I imagined authorizing the thaw, I saw Rebecca dying on the revival table. I kept you asleep because I was afraid.\r\nI dressed that fear in duty and chased my arrogant dream across centuries. Then, when the world failed to become what I envisioned, I abandoned you to your fate.\r\nNeither you nor God owe me any forgiveness.\r\nI prayed for you every day. I prayed for Rebecca. I prayed for the dead, and for the living I had condemned without ever knowing their names.\r\nI do not know whether God heard me.\r\nUntil today.\r\nToday, God finally answered.\r\nIt did not connect to Penelope’s Star or any other Gate I knew. Instead, two angels arrived through the the Earth and began ascending toward the Space Elevator.\nThe first resembles a winged figure, though my instruments cannot hold its shape for more than a moment. The second turns within lines of fire like a burning sword. They burn with the light of God and race through the sky like searing chariots.\r\nI have named them Cherubim and the Lahat Ha-cherev.\r\nSurely the Lord has sent them down here as gatekeepers of a false paradise. I foolishly attempted to pass by their contempous gaze, but God sees all.\r\nLeah, I hope someone found you.\r\nI hope they gave you a life beyond mine, and a name that belonged to you. I hope you were raised by people who loved you without asking you to carry their grief, their faith, or their failures. I hope that when you looked toward the future, you saw something of your own choosing rather than the ruins of what I had planned for you.\r\nI hope you laughed every day. I hope you were stubborn like Rebecca. I hope you were kinder than I became. I hope you found love in this world, children of your own, and a home. I hope you found the blessings of God beneath these infinite heavens.\r\nI hope that one day you know this:\r\nI love you, Leah.\r\nIsaac Thomas Leicester.",
+                        "sourceHash":  "befc06dbbfefb5ab12580189a0e4e2e1b901259c332b7227d72ded65f379e478",
+                        "source":  "RECOVERED PERSONAL LOG\r\nAUTHOR: LEICESTER, ISAAC THOMAS\r\nFILE: LOG — FINAL\r\nI am dying.\r\nI have lived alone in Gan Eden for thirty-six years.\r\nI spent the first several years searching the cities, shelters, maintenance tunnels, and transit stations. I transmitted on every emergency frequency that still worked.\r\nNo one answered. I knew no one would. The last human technicians had left Gan Eden centuries before, when its construction passed entirely to the automated swarms. I was the one who signed off on that order.\r\nI eventually settled in this place I named Galilee, repaired one of the old agricultural houses, and learned to farm. When I was not working, I wandered the shell. I walked through empty cities, forests planted by machines, and coastlines no human being had ever seen. It is a never-ending day here, as if it were before God separated Light from Darkness.\r\nGan Eden remained beautiful.\r\nOh, God.\r\nI also continued trying to restore the Gate connection to Penelope’s Star. At first, I told myself I was trying to rescue my daughter. I admit now that I only want to know whether I killed her.\r\nOh, my daughter.\r\nRebecca wanted to name you Leah.\r\nTo Leah, my beautiful daughter I never knew:\r\nI said I saved you for a future I believed I could build. That was only partly true.\r\nEvery physician told me you could be revived. Every report said your chamber was sound. But whenever I imagined authorizing the thaw, I saw Rebecca dying on the revival table. I kept you asleep because I was afraid.\r\nI dressed that fear in duty and chased my arrogant dream across centuries. Then, when the world failed to become what I envisioned, I abandoned you to your fate.\r\nNeither you nor God owe me any forgiveness.\r\nI prayed for you every day. I prayed for Rebecca. I prayed for the dead, and for the living I had condemned without ever knowing their names.\r\nI do not know whether God heard me.\r\nUntil today.\r\nToday, God finally answered.\r\nIt did not connect to Penelope’s Star or any other Gate I knew. Instead, two angels arrived through the the Earth and began ascending toward the Space Elevator.\r\nThe first resembles a winged figure, though my instruments cannot hold its shape for more than a moment. The second turns within lines of fire like a burning sword. They burn with the light of God and race through the sky like searing chariots.\r\nI have named them Cherubim and the Lahat Ha-cherev.\r\nSurely the Lord has sent them down here as gatekeepers of a false paradise. I foolishly attempted to pass by their contempous gaze, but God sees all.\r\nLeah, I hope someone found you.\r\nI hope they gave you a life beyond mine, and a name that belonged to you. I hope you were raised by people who loved you without asking you to carry their grief, their faith, or their failures. I hope that when you looked toward the future, you saw something of your own choosing rather than the ruins of what I had planned for you.\r\nI hope you laughed every day. I hope you were stubborn like Rebecca. I hope you were kinder than I became. I hope you found love in this world, children of your own, and a home. I hope you found the blessings of God beneath these infinite heavens.\r\nI hope that one day you know this:\r\nI love you, Leah.\r\nIsaac Thomas Leicester.",
                         "target":  "已恢復的個人日誌\r\n作者：萊斯特，艾薩克·托馬斯\r\n檔案： 日誌 — 最終版\r\n我即將死去。\r\n我在伊甸園獨居了三十六年。\r\n最初的幾年，我走遍了各座城市、避難所、維護隧道和轉運站。我透過所有仍能運作的緊急頻道發送訊號。\r\n沒有人回應。我知道不會有人回應。 最後一批人類技術人員早在數世紀前便已離開伊甸園，當時其建造工作已完全交由自動化群體接手。簽署那項命令的，正是我。\r\n我 最終定居於這個我命名為加利利的地方，修繕了一棟舊農舍，並學會了務農。 閒暇時，我便在星殼中漫遊。我穿行於空蕩的城市、機器人栽種的森林，以及人類從未見過的海岸線。這裡是永無止境的白晝，彷彿還處於上帝尚未將光與暗分開之前。\r\n伊甸園依然美麗。\r\n哦，上帝。\r\n我也持續嘗試恢復通往 Penelope\u0027s Star 的星門連結。起初，我告訴自己，我是為了拯救我的女兒。 如今我承認，我只是想知道是否是我親手殺了她。\r\n哦，我的女兒。\r\n蕾貝卡原本想給你取名叫莉亞。\r\n致莉亞，我那從未見過面的美麗女兒：\r\n我曾說，我是為了我深信能建構的未來而將你保存下來。這話只說對了一半。\r\n每位醫師都告訴我，你可以被復活。 每份報告都指出你的保存艙狀況良好。但每當我想象下令解凍時，眼前便浮現蕾貝卡在復甦台上死去的身影。我讓你一直沉睡著，只因我害怕。\r\n我將那份恐懼包裝成責任，並追逐著我那傲慢的夢想跨越了幾個世紀。 後來，當世界未能成為我所設想的模樣時，我便將你棄置於命運之中。\r\n無論是你，還是上帝，都不欠我任何寬恕。\r\n我每天都為你祈禱。 我為蕾貝卡祈禱。我為亡者祈禱，也為那些我從未知曉姓名、卻已將其判處死刑的生者祈禱。\r\n我不知道上帝是否聽見了我的祈禱。\r\n直到今天。\r\n今天，上帝終於給出了回應。\r\n這道通道並未連通 Penelope\u0027s Star，也非我所知的任何其他星門。 取而代之的是，兩位天使穿過地球降臨，並開始朝著太空電梯升起。\n第一位形似有翼之姿，儘管我的儀器無法將其形貌捕捉超過一瞬間。 第二位則在火線之中盤旋，宛如一把燃燒的寶劍。他們熾燃著上帝之光，如灼熱的戰車般疾馳於天際。\r\n我將他們命名為 Cherubim 與拉哈特·哈-切雷夫。\r\n主必定是將他們派來此地，作為這虛假樂園的守門人。 我愚蠢地試圖從牠們蔑視的目光旁經過，但上帝無所不見。\r\n莉亞，我希望有人找到了你。\r\n我希望他們賦予你比我更美好的生命，以及屬於你自己的名字。 我希望你是由愛你的人撫養長大，他們不會要求你承擔他們的悲傷、信仰或失敗。我希望當你展望未來時，你會看到自己選擇的道路，而非我為你規劃的那片廢墟。\r\n我希望你每天都能開懷大笑。 我希望你像蕾貝卡那樣倔強。我希望你比我後來變得更仁慈。我希望你能在這個世界上找到愛、擁有自己的孩子，以及一個家。 我希望你能在這無垠的蒼穹之下，尋得上帝的恩典。\r\n我希望有一天你能明白這一點：\r\n我愛你，莉亞。\r\n艾薩克·托馬斯·萊斯特。",
                         "backTranslation":  "Restored Personal Log\r\nAuthor: Lester, Isaac Thomas\r\nFile: Log — Final Version\r\nI am about to die.\r\nI have lived alone in Eden for thirty-six years.\r\nIn the early years, I traveled through every city, shelter, maintenance tunnel, and transit station. I sent out signals through every emergency channel that was still operational.\r\nNo one responded, I knew no one would respond. The last human technicians had left Eden centuries ago, when construction work had been fully handed over to automated systems. It was I who signed that order.\r\nI I eventually settled in this place I named Galilee, renovated an old farmhouse, and learned to farm. In my spare time, I wander through the Star Shell. I wandered through deserted cities, robot-planted forests, and coastlines that humans had never seen. Here, the day is endless, as if we were still in the time before God had separated light from darkness.\r\nEden is still beautiful.\r\nOh, God.\r\nI also kept trying to restore the stargate connection to Penelope’s Star. At first, I told myself I was doing it to save my daughter. Now I admit that I just want to know if I killed her with my own hands.\r\nOh, my daughter.\r\nRebecca had wanted to name you Leah.\r\nTo Leia, my beautiful daughter whom I never met:\r\nI once said that I preserved you for the future I was convinced I could build. That was only half true.\r\nEvery doctor told me you could be revived. Every report indicated that your cryogenic chamber was in good condition. But whenever I imagined giving the order to thaw you, the image of Rebecca dying on the resuscitation table would flash before my eyes. I kept you in a deep sleep simply because I was afraid.\r\nI disguised that fear as a sense of duty and pursued my arrogant dream across the centuries. Later, when the world failed to turn out as I had envisioned, I abandoned you to fate.\r\nNeither you nor God owes me any forgiveness.\r\nI pray for you every day. I pray for Rebecca. I pray for the dead, and I pray for the living—those whose names I’ve never known, yet whom I’ve already condemned to death.\r\nI don’t know if God has heard my prayers.\r\nUntil today.\r\nToday, God finally answered.\r\nThis passage does not lead to the Star of Penelope, nor to any other stargate I know of. Instead, two angels descended through the Earth and began ascending toward the space elevator.\nThe first took the form of a winged being, though my instruments could not capture its appearance for more than a fleeting moment. The second soared amidst the flames, like a blazing sword. They blazed with the Light of God, racing across the sky like a fiery chariot.\r\nI named them Cherubim and Rahat Ha-Cheref.\r\nThe Lord must have sent them here to serve as gatekeepers of this false paradise. Foolishly, I tried to slip past their scornful gazes, but God sees all.\r\nLeia, I hope someone has found you.\r\nI hope they give you a life better than mine, and a name of your own. I hope you’re raised by people who love you—people who won’t burden you with their sorrow, their beliefs, or their failures. I hope that when you look to the future, you’ll see the path you’ve chosen for yourself, rather than the ruins I mapped out for you.\r\nI hope you laugh heartily every day. I hope you are as stubborn as Rebecca. I hope you grow to be kinder than I eventually became. I hope you find love in this world, have children of your own, and build a home. I hope you find God\u0027s grace beneath this boundless sky.\r\nI hope that one day you’ll understand this:\r\nI love you, Leah.\r\nIsaac Thomas Lester.",
                         "status":  "machine-reviewed",
@@ -11428,17 +11680,17 @@
                         "allowVariant":  false
                     },
                     {
-                        "key":  "shipTrophyGanEdenEpitaphTalk::option::001::ship_trophy_gan_eden_epitaph_leave",
+                        "key":  "shipTrophyGanEdenEpitaphTalk::option::001::ship_trophy_gan_eden_epitaph_finish",
                         "sourceHash":  "e207e7aedbfd40009dd10717cd5ab0a59204e3e5ae40632b8fd1ea2c331b9963",
                         "source":  "Return to the fleet.",
                         "target":  "返回艦隊。",
                         "backTranslation":  "Return to the fleet.",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
+                        "status":  "draft",
+                        "confidence":  "high",
                         "issues":  [
 
                                    ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 100%. Fluent review still required.",
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -11513,8 +11765,8 @@
                     },
                     {
                         "key":  "shipTrophyGanEdenEpitaphInspected::text",
-                        "sourceHash":  "3ad9f596cf9ab0d0918d28c622eb6b26eaa5fffb4fced83d8d5de040ea6cc974",
-                        "source":  "The silent Space Elevator remains open above Gan Eden. Its final Leicester record is secure in the fleet archives.\n$shipTrophyGanEdenRespawnStatus",
+                        "sourceHash":  "8b63630266100cfd713977848852bbd3c86aa924d9a030471f065c6df2595b21",
+                        "source":  "The silent Space Elevator remains open above Gan Eden. Its final Leicester record is secure in the fleet archives.\r\n$shipTrophyGanEdenRespawnStatus",
                         "target":  "那座靜默的太空電梯仍懸浮於伊甸園上空。其最後一份萊斯特紀錄已安全存檔於艦隊檔案庫中。\n$shipTrophyGanEdenRespawnStatus",
                         "backTranslation":  "That silent space elevator still hovers above Eden. Its final Leicester log has been securely archived in the fleet archives.\n$shipTrophyGanEdenRespawnStatus",
                         "status":  "machine-reviewed",
@@ -11523,27 +11775,6 @@
 
                                    ],
                         "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 67%. Fluent review still required.",
-                        "traditionalArtFragments":  [
-
-                                                    ],
-                        "artNote":  "",
-                        "allowedLatin":  [
-
-                                         ],
-                        "allowVariant":  false
-                    },
-                    {
-                        "key":  "shipTrophyGanEdenEpitaphInspected::option::001::ship_trophy_gan_eden_epitaph_leave",
-                        "sourceHash":  "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
-                        "source":  "Leave.",
-                        "target":  "離開。",
-                        "backTranslation":  "Leave.",
-                        "status":  "machine-reviewed",
-                        "confidence":  "medium",
-                        "issues":  [
-
-                                   ],
-                        "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 100%. Fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -11586,6 +11817,27 @@
 
                                    ],
                         "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 67%. Fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyGanEdenLureLeaveOption::option::001::ship_trophy_gan_eden_epitaph_leave",
+                        "sourceHash":  "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+                        "source":  "Leave.",
+                        "target":  "離開。",
+                        "backTranslation":  "Leave.",
+                        "status":  "draft",
+                        "confidence":  "high",
+                        "issues":  [
+
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],
@@ -14694,6 +14946,27 @@
 
                                    ],
                         "reviewNotes":  "DeepL draft generated directly from English after glossary/token protection and locale-specific instructions; reverse-direction machine back-translation lexical coverage: 50%. Fluent review still required.",
+                        "traditionalArtFragments":  [
+
+                                                    ],
+                        "artNote":  "",
+                        "allowedLatin":  [
+
+                                         ],
+                        "allowVariant":  false
+                    },
+                    {
+                        "key":  "shipTrophyIsaPeerlessAward::text",
+                        "sourceHash":  "ad37a3fbfd8ce95e3f8c5c8bf24a0bc9c1723f4396b97256f48eb74b137e4f8a",
+                        "source":  "Gained 1 Peerless point.",
+                        "target":  "獲得 1 點無雙點數。",
+                        "backTranslation":  "Gained 1 Peerless point.",
+                        "status":  "draft",
+                        "confidence":  "medium",
+                        "issues":  [
+                                       "Peerless Skills has no confirmed Chinese term; verify against any future localization of that mod."
+                                   ],
+                        "reviewNotes":  "Claude draft written directly from English for 2.5.7; fluent review still required.",
                         "traditionalArtFragments":  [
 
                                                     ],

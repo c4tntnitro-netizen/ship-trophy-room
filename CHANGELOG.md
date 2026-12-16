@@ -1,5 +1,12 @@
 # Hall of Triumph changelog
 
+## 2.5.7 Chinese editions, pre-beta 1 - 2026-12-15
+
+- Rebases the Simplified (`zh-Hans-CN`) and Traditional (`zh-Hant-TW`) Chinese editions from 2.0.0 onto 2.5.7.
+- Translates the dialogue, interface, and settings text added or changed since 2.0.0, including the pristine Kite conversation, Isa's recruitment and Hall-completion scenes, the Ship Gallery, and the preservation stipend.
+- Moves Isa's sensor-profile and burn-level bonus labels and the monthly story-point message into the localizable strings file.
+- These translations have not been reviewed by a fluent speaker or tested in-game.
+
 ## 2.5.7 Beta - 2026-12-13
 
 - Adds update checking through Version Checker and LunaLib.

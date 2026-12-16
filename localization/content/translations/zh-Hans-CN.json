@@ -10,7 +10,7 @@
           "key": "ship_trophy_room",
           "fields": {
             "name": {"source": "Hall of Triumph", "target": "凯旋殿堂"},
-            "desc": {"source": "A climate-controlled gallery and reserve berth complex for storied vessels. Ships placed in its dedicated storage become trophies whose legends are refined into occasional story points.", "target": "一座为传奇舰船打造的恒温展馆与备用泊位综合体。存入专用仓库的舰船会成为展品，其传奇经历将不时凝练为故事点。"}
+            "desc": {"source": "A climate-controlled gallery and reserve berth complex for storied vessels. Ships placed in its dedicated storage become trophies whose legends are refined into occasional story points and a small monthly preservation stipend. The berths require crew, supplies, and heavy machinery.", "target": "一座为传奇舰船打造的恒温展馆与备用泊位综合体。存入专用仓库的舰船会成为展品，其传奇经历将不时凝练为故事点，并带来一小笔每月保存津贴。泊位需要船员、补给品和重型机械。"}
           }
         },
         {
@@ -147,6 +147,22 @@
             "fieldName": {"source": "Hall Achievements", "target": "殿堂成就"},
             "fieldDescription": {"source": "TRUE: When Nexerelin and MagicLib are enabled, incomplete Hall achievements are shown and their progress is checked. FALSE: Incomplete Hall achievements are hidden and make no progress; completed achievements remain visible. This setting has no effect when either optional mod is absent.", "target": "TRUE：启用 Nexerelin 与 MagicLib 时，会显示未完成的殿堂成就并检查其进度。FALSE：未完成的殿堂成就会隐藏且不再推进；已完成的成就仍然可见。任一可选模组缺失时，此设置均不生效。"},
             "tab": {"source": "Achievements", "target": "成就"}
+          }
+        },
+        {
+          "keyColumn": "fieldID", "key": "shipTrophyGalleryHeader",
+          "fields": {
+            "fieldName": {"source": "Ship Gallery", "target": "舰船展厅"},
+            "defaultValue": {"source": "Ship Gallery", "target": "舰船展厅"},
+            "tab": {"source": "Gallery", "target": "展厅"}
+          }
+        },
+        {
+          "keyColumn": "fieldID", "key": "shipTrophyShipGalleryEnabled",
+          "fields": {
+            "fieldName": {"source": "Ship Gallery (Unstable)", "target": "舰船展厅（不稳定）"},
+            "fieldDescription": {"source": "WARNING: This option is unstable. Tours may cause the star-system background texture to disappear, and some ship weapons or decorative details may be missing. Disabled by default. TRUE: Show the Ship Gallery option at player colonies with a functional Hall of Triumph. FALSE: Hide the option and prevent opening the Gallery.", "target": "警告：此选项不稳定。导览可能导致星系背景贴图消失，部分舰船武器或装饰细节也可能缺失。默认禁用。TRUE：在拥有正常运作的凯旋殿堂的玩家殖民地显示舰船展厅选项。FALSE：隐藏该选项并阻止打开展厅。"},
+            "tab": {"source": "Gallery", "target": "展厅"}
           }
         }
       ]
@@ -665,7 +681,21 @@
     {
       "path": "data/variants/ship_trophy_golden_tesseract_Attack.variant",
       "edits": [{"key": "display", "source": "\"displayName\": \"Aureate Attack\"", "target": "\"displayName\": \"金辉突击\""}]
-    }
+    },
+    {"path": "data/variants/ivory/ship_trophy_ivory_apex_Assault.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Assault\"", "target": "\"displayName\": \"突击\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_apex_Missile.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Missile\"", "target": "\"displayName\": \"导弹\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_apex_Overdriven.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Overdriven\"", "target": "\"displayName\": \"超载\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_apex_Standard.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Standard\"", "target": "\"displayName\": \"标准\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_brilliant_Standard.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Standard\"", "target": "\"displayName\": \"标准\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_brilliant_Support.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Support\"", "target": "\"displayName\": \"支援\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_fulgent_Assault.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Assault\"", "target": "\"displayName\": \"突击\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_glimmer_Assault.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Assault\"", "target": "\"displayName\": \"突击\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_lumen_Standard.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Standard\"", "target": "\"displayName\": \"标准\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_nova_Attack.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Attack\"", "target": "\"displayName\": \"进攻\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_nova_Standard.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Standard\"", "target": "\"displayName\": \"标准\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_radiant_Assault.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Assault\"", "target": "\"displayName\": \"突击\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_radiant_Strike.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Strike\"", "target": "\"displayName\": \"打击\""}]},
+    {"path": "data/variants/ivory/ship_trophy_ivory_scintilla_Strike.variant", "edits": [{"key": "display", "source": "\"displayName\": \"Strike\"", "target": "\"displayName\": \"打击\""}]}
   ],
   "localizedFiles": [
     {

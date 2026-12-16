@@ -84,3 +84,4 @@ Cherubim,lore,Cherubim,Cherubim,keep-latin,Named Omega Shard; FOSSIC also preser
 Lahat Haharev,lore,Lahat Haharev,Lahat Haharev,keep-latin,Named Omega Shard; preserve the Hebrew-derived proper name in Latin.
 Penelope's Star,proper-name,Penelope's Star,Penelope's Star,keep-latin,Verified against the current FOSSIC corpus and its convention that star and system names remain in Latin.
 Penelope’s Star,proper-name,Penelope's Star,Penelope's Star,locked,Curly-apostrophe source variant; normalize to the current FOSSIC Latin system name.
+Eventide,world,Eventide,Eventide,keep-latin,Current FOSSIC convention preserves planet names in Latin.

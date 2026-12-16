@@ -334,6 +334,8 @@
 
     "story_point_monthly_singular": "Hall of Triumph generated %s story point this month.",
     "story_point_monthly_plural": "Hall of Triumph generated %s story points this month.",
+    "isa_bonus_sensor_profile": "Isa: fleetwide sensor baffling",
+    "isa_bonus_burn_level": "Isa: synchronized drive tuning",
 
     "boss_respawn_reconstructed": "Space Elevator telemetry reports that Cherubim and Lahat Haharev have already reconstructed.",
     "boss_respawn_less_than_day": "less than one day",
