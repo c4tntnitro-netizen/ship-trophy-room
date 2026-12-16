@@ -459,7 +459,8 @@ function Get-NumericTokenSequence {
     foreach ($match in [regex]::Matches(
             $Text,
             '(?<![\p{L}\p{N}_])\d[\d,.]*(?:%|f)?(?![\p{L}\p{N}_])')) {
-        $tokens.Add($match.Value)
+        # A sentence-ending period or comma is punctuation, not part of the number.
+        $tokens.Add($match.Value.TrimEnd([char[]]@('.', ',')))
     }
     return [string[]]$tokens.ToArray()
 }

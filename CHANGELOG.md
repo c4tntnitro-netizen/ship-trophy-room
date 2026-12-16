@@ -1,5 +1,13 @@
 # Hall of Triumph changelog
 
+## 2.5.7 Chinese editions, pre-beta 2 - 2026-12-16
+
+- Corrects older dialogue in both Chinese editions against the English text, including options that said the wrong thing, such as "Remain in Gan Eden" and the "Leave" option at the Shrouded Substrate briefing.
+- Uses one name per term across dialogue, quests, and tooltips: the Hall of Triumph, Coronal Hypershunts, the Power Transit Gate, Pathers, the Collapse, credits, flux, hullmods, Cherubim, and Lahat Haharev.
+- Matches the built-in hullmod names in Awe's bonus list to the names used by the Simplified Chinese game localization, with Traditional equivalents.
+- Adds the settled terms to the localization glossary so the translation check enforces them, and stops that check from counting a sentence-ending period as part of a number.
+- These translations have not been reviewed by a fluent speaker or tested in-game.
+
 ## 2.5.7 Chinese editions, pre-beta 1 - 2026-12-15
 
 - Rebases the Simplified (`zh-Hans-CN`) and Traditional (`zh-Hant-TW`) Chinese editions from 2.0.0 onto 2.5.7.

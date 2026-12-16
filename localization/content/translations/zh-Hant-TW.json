@@ -28,7 +28,7 @@
           "keyColumn": "id", "key": "ship_trophy_pod_community",
           "fields": {
             "name": {"source": "Pod Community", "target": "休眠艙社群"},
-            "desc": {"source": "Cryopods are common salvage in the surrounding wreck fields, and the Ring's revival wards have accumulated generations of people separated from their original lives by decades or centuries. Locals jokingly call them \"pod people\"; here, the term usually implies kinship rather than novelty.", "target": "周邊殘骸區經常能打撈到低溫休眠艙，而破碎之環的復甦病房已接納了好幾代與原本生活相隔數十年乃至數百年的人。當地人戲稱他們為\"艙裡人\"；在這裡，這個稱呼通常代表親緣與歸屬，而非獵奇。"}
+            "desc": {"source": "Cryopods are common salvage in the surrounding wreck fields, and the Ring's revival wards have accumulated generations of people separated from their original lives by decades or centuries. Locals jokingly call them \"pod people\"; here, the term usually implies kinship rather than novelty.", "target": "周邊殘骸區經常能打撈到冷凍艙，而破碎之環的復甦病房已接納了好幾代與原本生活相隔數十年乃至數百年的人。當地人戲稱他們為\"艙裡人\"；在這裡，這個稱呼通常代表親緣與歸屬，而非獵奇。"}
           }
         },
         {
@@ -114,8 +114,8 @@
         {
           "keyColumn": "fieldID", "key": "shipTrophyHullmodsEnabled",
           "fields": {
-            "fieldName": {"source": "Custom Hullmod Unlocks", "target": "自訂艦體改裝解鎖"},
-            "fieldDescription": {"source": "TRUE: Reward hullmods are visible in the refit picker and may be installed once their Hall of Triumph requirements are met. FALSE: Reward hullmods are hidden from the refit picker and cannot be newly installed. Hall of Triumph hullmods already fitted to ships remain installed and continue applying their full effects.", "target": "TRUE：獎勵艦體改裝會顯示於改裝選單，並可在滿足凱旋殿堂要求後安裝。FALSE：獎勵艦體改裝會從改裝選單中隱藏，且無法新安裝；已經安裝於艦船上的凱旋殿堂艦體改裝會保留並繼續完整生效。"},
+            "fieldName": {"source": "Custom Hullmod Unlocks", "target": "自訂船體改裝解鎖"},
+            "fieldDescription": {"source": "TRUE: Reward hullmods are visible in the refit picker and may be installed once their Hall of Triumph requirements are met. FALSE: Reward hullmods are hidden from the refit picker and cannot be newly installed. Hall of Triumph hullmods already fitted to ships remain installed and continue applying their full effects.", "target": "TRUE：獎勵船體改裝會顯示於改裝選單，並可在滿足凱旋殿堂要求後安裝。FALSE：獎勵船體改裝會從改裝選單中隱藏，且無法新安裝；已經安裝於艦船上的凱旋殿堂船體改裝會保留並繼續完整生效。"},
             "tab": {"source": "Rewards", "target": "獎勵"}
           }
         },
@@ -239,8 +239,8 @@
           "keyColumn": "id", "key": "ship_trophy_isa_provenance",
           "fields": {
             "name": {"source": "Awe", "target": "敬畏"}, "tech/manufacturer": {"source": "Hall of Triumph", "target": "凱旋殿堂"}, "uiTags": {"source": "Special", "target": "特殊"},
-            "desc": {"source": "Isa's study of the Onslaught XIV, Paragon, Invictus, Conquest, and Executor doubles supported positive S-mod bonuses. Compatible modded hullmods are listed when present on the ship. S-mod penalties are unchanged.", "target": "艾薩對攻勢 (XIV)、典範、不敗、征服者與執行官的研究，會使支援的正面內建船體改裝加成提高為兩倍。艦船裝有相容的模組船體改裝時，也會將其列出。內建船體改裝的負面效果不變。"},
-            "short": {"source": "Doubles supported positive S-mod bonuses.", "target": "使支援的正面內建船體改裝加成提高為兩倍。"}
+            "desc": {"source": "Isa's study of the Onslaught XIV, Paragon, Invictus, Conquest, and Executor doubles supported positive S-mod bonuses. Compatible modded hullmods are listed when present on the ship. S-mod penalties are unchanged.", "target": "艾薩對攻勢 (XIV)、典範、不敗、征服者與執行官的研究，會使支援的正面 S 插加成提高為兩倍。艦船裝有相容的模組船體改裝時，也會將其列出。S 插的負面效果不變。"},
+            "short": {"source": "Doubles supported positive S-mod bonuses.", "target": "使支援的正面 S 插加成提高為兩倍。"}
           }
         },
         {
@@ -271,8 +271,8 @@
           "keyColumn": "id", "key": "ship_trophy_abundant_mercy",
           "fields": {
             "name": {"source": "Vow", "target": "誓約"}, "tech/manufacturer": {"source": "Hall of Triumph", "target": "凱旋殿堂"}, "uiTags": {"source": "Defenses, Fighter Bays", "target": "防禦, 戰機甲板"},
-            "desc": {"source": "Abundant Mercy recovery doctrine reduces crew casualties by %s and fighter refit time by %s.", "target": "豐沛的慈悲號的救援學說使船員傷亡降低%s，並使戰機整備時間縮短%s。"},
-            "short": {"source": "Hospitaller recovery doctrine.", "target": "救護騎士團救援學說。"}
+            "desc": {"source": "Abundant Mercy recovery doctrine reduces crew casualties by %s and fighter refit time by %s.", "target": "豐沛慈悲號的救援學說使船員傷亡降低%s，並使戰機整備時間縮短%s。"},
+            "short": {"source": "Hospitaller recovery doctrine.", "target": "聖約翰騎士團救援學說。"}
           }
         },
         {
@@ -313,9 +313,9 @@
             "text4": {"source": "200% speed | Kinetic | 50% | -50%", "target": "200%速度 | 動能 | 50% | -50%"}
           }
         },
-        {"keyColumn": "id", "key": "ship_trophy_shattered_ring", "fields": {"text1": {"source": "The station called the Shattered Ring has been built through the largest surviving arc of an ancient adamantine megastructure. Habitats, docks, revival wards, and salvage gantries cling to the fracture like barnacles. The surrounding debris is divided into jealously guarded orbital claims known as wreck-farms. Generations of salvagers have worked these plots, drawing metals, machinery, intact hull sections, and the occasional living cryopod from a field that has never quite run dry.", "target": "名為破碎之環的太空站貫穿一座古老精金巨構殘存的最大弧段而建。居住艙、船塢、復甦病房和打撈龍門架如藤壺般攀附在斷口上。周邊殘骸被劃分為戒備森嚴的軌道作業權區，當地人稱之為殘骸農場。幾代打撈者在這些區塊中工作，從這片彷彿永不枯竭的殘骸帶裡收集金屬、機械、完整艦體部件，偶爾還能找到仍有生命跡象的低溫休眠艙。"}}},
+        {"keyColumn": "id", "key": "ship_trophy_shattered_ring", "fields": {"text1": {"source": "The station called the Shattered Ring has been built through the largest surviving arc of an ancient adamantine megastructure. Habitats, docks, revival wards, and salvage gantries cling to the fracture like barnacles. The surrounding debris is divided into jealously guarded orbital claims known as wreck-farms. Generations of salvagers have worked these plots, drawing metals, machinery, intact hull sections, and the occasional living cryopod from a field that has never quite run dry.", "target": "名為破碎之環的太空站貫穿一座古老精金巨構殘存的最大弧段而建。居住艙、船塢、復甦病房和打撈龍門架如藤壺般攀附在斷口上。周邊殘骸被劃分為戒備森嚴的軌道作業權區，當地人稱之為殘骸農場。幾代打撈者在這些區塊中工作，從這片彷彿永不枯竭的殘骸帶裡收集金屬、機械、完整艦體部件，偶爾還能找到仍有生命跡象的冷凍艙。"}}},
         {"keyColumn": "id", "key": "ship_trophy_gan_eden_space_elevator", "fields": {"text1": {"source": "A silent transit terminus rises inward from a remote district of the Dyson sphere's shell. Passenger concourses and cargo spines stand empty, but a sealed continuity archive remains alive behind the station's inner bulkheads.", "target": "一座寂靜的轉運總站從戴森球外殼的偏遠區域向內聳起。旅客大廳與貨運脊線空無一人，但太空站內層艙壁之後，一座封閉的延續檔案庫仍在運作。"}}},
-        {"keyColumn": "id", "key": "ship_trophy_gan_eden_external_ring", "fields": {"text1": {"source": "A solitary adamantine Power Transit Gate floating at the center of a starless system near the northeastern edge of the Sector. Its coordinates were reconstructed from the synchronized routing vectors hidden in both Coronal Hypershunts. The Gate points beyond ordinary hyperspace geometry, toward the sealed interior called Gan Eden.", "target": "一座孤零零的精金能量轉運星門漂浮在星域東北邊緣附近一個無恆星星系的中心。其座標由兩座星冕分流器中隱藏的同步路由向量重建而成。這座星門指向常規超空間幾何之外，通往名為伊甸園的封閉內部。"}}},
+        {"keyColumn": "id", "key": "ship_trophy_gan_eden_external_ring", "fields": {"text1": {"source": "A solitary adamantine Power Transit Gate floating at the center of a starless system near the northeastern edge of the Sector. Its coordinates were reconstructed from the synchronized routing vectors hidden in both Coronal Hypershunts. The Gate points beyond ordinary hyperspace geometry, toward the sealed interior called Gan Eden.", "target": "一座孤零零的精金能量轉運星門漂浮在星區東北邊緣附近一個無恆星星系的中心。其座標由兩座星冕分流器中隱藏的同步路由向量重建而成。這座星門指向常規超空間幾何之外，通往名為伊甸園的封閉內部。"}}},
         {"keyColumn": "id", "key": "ship_trophy_gan_eden_heavens_scar", "fields": {"text1": {"source": "Gan Eden's inner shell is blackened around a narrow, orange-hot puncture. Whatever struck it burned through from the outside in.", "target": "伊甸園的內殼在一道狹窄、熾橙的穿孔周圍焦黑一片。無論撞上它的是什麼，都從外向內燒穿了外殼。"}}},
         {"keyColumn": "id", "key": "ship_trophy_gan_eden_surface_site", "fields": {"text1": {"source": "A surveyed settlement anchor built directly into Gan Eden's inner shell. Its boundaries follow permanent terrain, utility, and load-bearing districts in the megastructure; it is a fixed surface location, not a separate world.", "target": "一處已完成勘測的聚落錨區，直接建在伊甸園的內殼之中。其邊界依照巨構內永久性的地形、公用設施和承重區劃定；這裡是固定的地表地點，而非一顆獨立世界。"}}},
         {"keyColumn": "id", "key": "ship_trophy_flaming_sword", "fields": {"text1": {"source": "A vast coherent rift projected as a blade of annihilating light, stabilized by an aureate focusing lattice built into its bearer.", "target": "一道龐大的相干裂隙，被投射成毀滅之光的劍刃，並由承載者內部的金輝聚焦晶格加以穩定。"}}}

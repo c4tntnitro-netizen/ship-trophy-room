@@ -85,3 +85,16 @@ Lahat Haharev,lore,Lahat Haharev,Lahat Haharev,keep-latin,Named Omega Shard; pre
 Penelope's Star,proper-name,Penelope's Star,Penelope's Star,keep-latin,Verified against the current FOSSIC corpus and its convention that star and system names remain in Latin.
 Penelope’s Star,proper-name,Penelope's Star,Penelope's Star,locked,Curly-apostrophe source variant; normalize to the current FOSSIC Latin system name.
 Eventide,world,Eventide,Eventide,keep-latin,Current FOSSIC convention preserves planet names in Latin.
+hypershunt,starsector-term,星冕分流器,星冕分流器,locked,Short source form of Coronal Hypershunt; do not render as a hyperspace channel or jump.
+Power Transit Gate,world,能量中转星门,能量轉運星門,locked,Matches the in-game entity name in the content translations.
+Eden Transit Ring,world,伊甸中转环,伊甸轉運環,locked,Matches the in-game entity name in the content translations.
+the Collapse,starsector-term,大崩塌,大崩塌,locked,Verified against the current FOSSIC corpus; the historical event only.
+Persean Sector,starsector-term,英仙座星区,英仙座星區,locked,Consistent with the locked Persean League rendering.
+Pather,starsector-term,左径,左徑,locked,Members are 左径信徒/左徑信徒; adjectival uses take 左径/左徑 alone.
+flux grid,starsector-term,幅能网络,幅能網路,locked,Flux is 幅能 throughout; never 磁通.
+Abundant Mercy,starsector-term,丰沛慈悲,豐沛慈悲,locked,Ship name; add 号/號 when it names the vessel in a sentence.
+Mairaath,world,Mairaath,Mairaath,keep-latin,Current FOSSIC convention preserves planet names in Latin.
+credits,starsector-term,星币,星幣,locked,Starsector currency.
+Volturn,world,Volturn,Volturn,keep-latin,Current FOSSIC convention preserves planet names in Latin; also used for the adjective Volturnian.
+Lahat Ha-Cherev,lore,Lahat Ha-Cherev,Lahat Ha-Cherev,keep-latin,Hyphenated source variant used in narration.
+Lahat Ha-cherev,lore,Lahat Ha-cherev,Lahat Ha-cherev,keep-latin,Hyphenated source variant used in Isaac's final log.

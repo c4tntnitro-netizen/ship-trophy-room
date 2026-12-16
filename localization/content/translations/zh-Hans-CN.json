@@ -31,7 +31,7 @@
           "key": "ship_trophy_pod_community",
           "fields": {
             "name": {"source": "Pod Community", "target": "休眠舱社群"},
-            "desc": {"source": "Cryopods are common salvage in the surrounding wreck fields, and the Ring's revival wards have accumulated generations of people separated from their original lives by decades or centuries. Locals jokingly call them \"pod people\"; here, the term usually implies kinship rather than novelty.", "target": "周边残骸区里经常能打捞到低温休眠舱，而破碎之环的复苏病房已经接纳了好几代与原本生活相隔数十年乃至数百年的人。当地人戏称他们为\"舱里人\"；在这里，这个称呼通常意味着亲缘与归属，而非猎奇。"}
+            "desc": {"source": "Cryopods are common salvage in the surrounding wreck fields, and the Ring's revival wards have accumulated generations of people separated from their original lives by decades or centuries. Locals jokingly call them \"pod people\"; here, the term usually implies kinship rather than novelty.", "target": "周边残骸区里经常能打捞到冷冻舱，而破碎之环的复苏病房已经接纳了好几代与原本生活相隔数十年乃至数百年的人。当地人戏称他们为\"舱里人\"；在这里，这个称呼通常意味着亲缘与归属，而非猎奇。"}
           }
         },
         {
@@ -117,8 +117,8 @@
           "keyColumn": "fieldID",
           "key": "shipTrophyRewardsHeader",
           "fields": {
-            "fieldName": {"source": "Showcase Rewards", "target": "展陈奖励"},
-            "defaultValue": {"source": "Showcase Rewards", "target": "展陈奖励"},
+            "fieldName": {"source": "Showcase Rewards", "target": "展示奖励"},
+            "defaultValue": {"source": "Showcase Rewards", "target": "展示奖励"},
             "tab": {"source": "Rewards", "target": "奖励"}
           }
         },
@@ -126,8 +126,8 @@
           "keyColumn": "fieldID",
           "key": "shipTrophyHullmodsEnabled",
           "fields": {
-            "fieldName": {"source": "Custom Hullmod Unlocks", "target": "自定义舰体改造解锁"},
-            "fieldDescription": {"source": "TRUE: Reward hullmods are visible in the refit picker and may be installed once their Hall of Triumph requirements are met. FALSE: Reward hullmods are hidden from the refit picker and cannot be newly installed. Hall of Triumph hullmods already fitted to ships remain installed and continue applying their full effects.", "target": "TRUE：奖励舰体改造会在改装选择器中显示，并可在满足凯旋殿堂要求后安装。FALSE：奖励舰体改造会从改装选择器中隐藏，且无法新安装；已经安装在舰船上的凯旋殿堂舰体改造会保留并继续完整生效。"},
+            "fieldName": {"source": "Custom Hullmod Unlocks", "target": "自定义船体插件解锁"},
+            "fieldDescription": {"source": "TRUE: Reward hullmods are visible in the refit picker and may be installed once their Hall of Triumph requirements are met. FALSE: Reward hullmods are hidden from the refit picker and cannot be newly installed. Hall of Triumph hullmods already fitted to ships remain installed and continue applying their full effects.", "target": "TRUE：奖励船体插件会在改装选择器中显示，并可在满足凯旋殿堂要求后安装。FALSE：奖励船体插件会从改装选择器中隐藏，且无法新安装；已经安装在舰船上的凯旋殿堂船体插件会保留并继续完整生效。"},
             "tab": {"source": "Rewards", "target": "奖励"}
           }
         },
@@ -183,7 +183,7 @@
           "key": "ship_trophy_room_doctrine_archive",
           "fields": {
             "name": {"source": "Doctrine of Triumph", "target": "凯旋学说"},
-            "description": {"source": "Completed all six vanilla doctrine showcase programs.", "target": "完成全部六项原版学说展陈项目。"}
+            "description": {"source": "Completed all six vanilla doctrine showcase programs.", "target": "完成全部六项原版学说展示计划。"}
           }
         },
         {
@@ -297,8 +297,8 @@
             "name": {"source": "Awe", "target": "敬畏"},
             "tech/manufacturer": {"source": "Hall of Triumph", "target": "凯旋殿堂"},
             "uiTags": {"source": "Special", "target": "特殊"},
-            "desc": {"source": "Isa's study of the Onslaught XIV, Paragon, Invictus, Conquest, and Executor doubles supported positive S-mod bonuses. Compatible modded hullmods are listed when present on the ship. S-mod penalties are unchanged.", "target": "艾萨对攻势 (XIV)、典范、不败、征服者与执行官的研究，会使受支持的正面内置船体插件加成翻倍。舰船装有兼容的模组船体插件时，也会将其列出。内置船体插件的负面效果不变。"},
-            "short": {"source": "Doubles supported positive S-mod bonuses.", "target": "使受支持的正面内置船体插件加成翻倍。"}
+            "desc": {"source": "Isa's study of the Onslaught XIV, Paragon, Invictus, Conquest, and Executor doubles supported positive S-mod bonuses. Compatible modded hullmods are listed when present on the ship. S-mod penalties are unchanged.", "target": "艾萨对攻势 (XIV)、典范、不败、征服者与执行官的研究，会使受支持的正面 S 插加成翻倍。舰船装有兼容的模组船体插件时，也会将其列出。S 插的负面效果不变。"},
+            "short": {"source": "Doubles supported positive S-mod bonuses.", "target": "使受支持的正面 S 插加成翻倍。"}
           }
         },
         {
@@ -337,8 +337,8 @@
             "name": {"source": "Vow", "target": "誓约"},
             "tech/manufacturer": {"source": "Hall of Triumph", "target": "凯旋殿堂"},
             "uiTags": {"source": "Defenses, Fighter Bays", "target": "防御, 战机甲板"},
-            "desc": {"source": "Abundant Mercy recovery doctrine reduces crew casualties by %s and fighter refit time by %s.", "target": "丰沛的慈悲号的救援学说使船员伤亡降低%s，并使战机整备时间缩短%s。"},
-            "short": {"source": "Hospitaller recovery doctrine.", "target": "救护骑士团救援学说。"}
+            "desc": {"source": "Abundant Mercy recovery doctrine reduces crew casualties by %s and fighter refit time by %s.", "target": "丰沛慈悲号的救援学说使船员伤亡降低%s，并使战机整备时间缩短%s。"},
+            "short": {"source": "Hospitaller recovery doctrine.", "target": "圣约翰骑士团救援学说。"}
           }
         },
         {
@@ -387,9 +387,9 @@
             "text4": {"source": "200% speed | Kinetic | 50% | -50%", "target": "200%速度 | 动能 | 50% | -50%"}
           }
         },
-        {"keyColumn": "id", "key": "ship_trophy_shattered_ring", "fields": {"text1": {"source": "The station called the Shattered Ring has been built through the largest surviving arc of an ancient adamantine megastructure. Habitats, docks, revival wards, and salvage gantries cling to the fracture like barnacles. The surrounding debris is divided into jealously guarded orbital claims known as wreck-farms. Generations of salvagers have worked these plots, drawing metals, machinery, intact hull sections, and the occasional living cryopod from a field that has never quite run dry.", "target": "名为破碎之环的空间站贯穿一座古老精金巨构残存的最大弧段而建。居住舱、船坞、复苏病房和打捞龙门架如藤壶般攀附在断口上。周边残骸被划分为戒备森严的轨道作业权区，当地人称之为残骸农场。几代打捞者在这些区块中劳作，从这片似乎永不枯竭的残骸带里收集金属、机械、完整舰体部件，偶尔还能找到仍有生命迹象的低温休眠舱。"}}},
+        {"keyColumn": "id", "key": "ship_trophy_shattered_ring", "fields": {"text1": {"source": "The station called the Shattered Ring has been built through the largest surviving arc of an ancient adamantine megastructure. Habitats, docks, revival wards, and salvage gantries cling to the fracture like barnacles. The surrounding debris is divided into jealously guarded orbital claims known as wreck-farms. Generations of salvagers have worked these plots, drawing metals, machinery, intact hull sections, and the occasional living cryopod from a field that has never quite run dry.", "target": "名为破碎之环的空间站贯穿一座古老精金巨构残存的最大弧段而建。居住舱、船坞、复苏病房和打捞龙门架如藤壶般攀附在断口上。周边残骸被划分为戒备森严的轨道作业权区，当地人称之为残骸农场。几代打捞者在这些区块中劳作，从这片似乎永不枯竭的残骸带里收集金属、机械、完整舰体部件，偶尔还能找到仍有生命迹象的冷冻舱。"}}},
         {"keyColumn": "id", "key": "ship_trophy_gan_eden_space_elevator", "fields": {"text1": {"source": "A silent transit terminus rises inward from a remote district of the Dyson sphere's shell. Passenger concourses and cargo spines stand empty, but a sealed continuity archive remains alive behind the station's inner bulkheads.", "target": "一座寂静的交通枢纽从戴森球外壳的偏远区域向内耸起。旅客大厅与货运脊线空无一人，但空间站内层舱壁之后，一座封闭的延续档案库仍在运作。"}}},
-        {"keyColumn": "id", "key": "ship_trophy_gan_eden_external_ring", "fields": {"text1": {"source": "A solitary adamantine Power Transit Gate floating at the center of a starless system near the northeastern edge of the Sector. Its coordinates were reconstructed from the synchronized routing vectors hidden in both Coronal Hypershunts. The Gate points beyond ordinary hyperspace geometry, toward the sealed interior called Gan Eden.", "target": "一座孤零零的精金能量中转星门漂浮在星域东北边缘附近一个无恒星星系的中心。其坐标由两座星冕分流器中隐藏的同步路由向量重建而成。这座星门指向常规超空间几何之外，通往名为伊甸园的封闭内部。"}}},
+        {"keyColumn": "id", "key": "ship_trophy_gan_eden_external_ring", "fields": {"text1": {"source": "A solitary adamantine Power Transit Gate floating at the center of a starless system near the northeastern edge of the Sector. Its coordinates were reconstructed from the synchronized routing vectors hidden in both Coronal Hypershunts. The Gate points beyond ordinary hyperspace geometry, toward the sealed interior called Gan Eden.", "target": "一座孤零零的精金能量中转星门漂浮在星区东北边缘附近一个无恒星星系的中心。其坐标由两座星冕分流器中隐藏的同步路由向量重建而成。这座星门指向常规超空间几何之外，通往名为伊甸园的封闭内部。"}}},
         {"keyColumn": "id", "key": "ship_trophy_gan_eden_heavens_scar", "fields": {"text1": {"source": "Gan Eden's inner shell is blackened around a narrow, orange-hot puncture. Whatever struck it burned through from the outside in.", "target": "伊甸园的内壳在一道狭窄、炽橙的穿孔周围焦黑一片。无论撞上它的是什么，都从外向内烧穿了外壳。"}}},
         {"keyColumn": "id", "key": "ship_trophy_gan_eden_surface_site", "fields": {"text1": {"source": "A surveyed settlement anchor built directly into Gan Eden's inner shell. Its boundaries follow permanent terrain, utility, and load-bearing districts in the megastructure; it is a fixed surface location, not a separate world.", "target": "一处已经勘测的定居点锚区，直接建在伊甸园的内壳之中。其边界依照巨构内永久性的地形、公用设施和承重区划定；这里是固定的地表地点，而非一颗独立世界。"}}},
         {"keyColumn": "id", "key": "ship_trophy_flaming_sword", "fields": {"text1": {"source": "A vast coherent rift projected as a blade of annihilating light, stabilized by an aureate focusing lattice built into its bearer.", "target": "一道庞大的相干裂隙，被投射成毁灭之光的剑刃，并由承载者内部的金辉聚焦晶格加以稳定。"}}}
